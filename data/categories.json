@@ -1,0 +1,47 @@
+[
+  {
+    "id": "engineering",
+    "name": "Engineering",
+    "short": "Engineering"
+  },
+  {
+    "id": "ai",
+    "name": "AI & Machine Learning",
+    "short": "AI/ML"
+  },
+  {
+    "id": "career",
+    "name": "Career",
+    "short": "Career"
+  },
+  {
+    "id": "life",
+    "name": "Life & Philosophy",
+    "short": "Life"
+  },
+  {
+    "id": "business",
+    "name": "Business & Entrepreneurship",
+    "short": "Business"
+  },
+  {
+    "id": "science",
+    "name": "Science & Research",
+    "short": "Science"
+  },
+  {
+    "id": "learning",
+    "name": "Productivity & Learning",
+    "short": "Learning"
+  },
+  {
+    "id": "decision",
+    "name": "Decision Making",
+    "short": "Decisions"
+  },
+  {
+    "id": "economics",
+    "name": "Economics & Technology",
+    "short": "Economics"
+  }
+]

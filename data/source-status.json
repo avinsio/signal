@@ -1,0 +1,188 @@
+{
+  "simon-willison": {
+    "state": "ok",
+    "items": 15,
+    "etag": null,
+    "modified": "Sat, 28 Nov 2026 17:45:40 GMT"
+  },
+  "martin-fowler": {
+    "state": "ok",
+    "items": 13,
+    "etag": "\"26bdb-660b9a264df80\"",
+    "modified": "Fri, 20 Nov 2026 18:44:30 GMT",
+    "config": "9db803ce9a890c48"
+  },
+  "julia-evans": {
+    "state": "ok",
+    "items": 20,
+    "etag": "W/\"7bea057597c116806f9f509cea1e1fdb-ssl\"",
+    "modified": null
+  },
+  "dan-luu": {
+    "state": "ok",
+    "items": 80,
+    "etag": "W/\"6afab2ce-659bd7\"",
+    "modified": "Mon, 16 Nov 2026 07:37:50 GMT",
+    "config": "0983b4b6f90256d7"
+  },
+  "jessie-frazelle": {
+    "state": "ok",
+    "items": 77,
+    "etag": "\"ee264b6ace11a41435a0ca09a21a4a2b\"",
+    "modified": "Thu, 10 Sep 2026 03:52:16 GMT"
+  },
+  "joel-spolsky": {
+    "state": "ok",
+    "items": 10,
+    "etag": "W/\"93822cf81dc6b455a0d98af5ea95f6db\"",
+    "modified": "Tue, 12 Mar 2024 16:23:46 GMT"
+  },
+  "eugene-yan": {
+    "state": "ok",
+    "items": 80,
+    "etag": "W/\"4728840bb8daef116b06e8b61b7f3e6c\"",
+    "modified": null
+  },
+  "chip-huyen": {
+    "state": "ok",
+    "items": 10,
+    "etag": "W/\"6a6bdc00-532d2\"",
+    "modified": "Thu, 30 Jul 2026 23:19:28 GMT"
+  },
+  "jeremy-howard": {
+    "state": "ok",
+    "items": 7,
+    "etag": "W/\"6b08a99c-32bd\"",
+    "modified": "Thu, 26 Nov 2026 21:50:20 GMT"
+  },
+  "andrej-karpathy": {
+    "state": "ok",
+    "items": 10,
+    "etag": "W/\"69d98cd7-d9f5c\"",
+    "modified": "Fri, 10 Apr 2026 23:50:47 GMT",
+    "config": "1e2a3fd53081679e"
+  },
+  "sebastian-raschka": {
+    "state": "ok",
+    "items": 20,
+    "etag": "W/\"2c2689-oOYsJdUQLQkn+P61vbQIntmvGU8\"",
+    "modified": null
+  },
+  "jay-alammar": {
+    "state": "ok",
+    "items": 10,
+    "etag": "W/\"6908c38a-35a9f\"",
+    "modified": "Mon, 03 Nov 2025 15:00:26 GMT"
+  },
+  "lilian-weng": {
+    "state": "ok",
+    "items": 52,
+    "etag": "W/\"6a55d3e4-13718\"",
+    "modified": "Tue, 14 Jul 2026 06:15:00 GMT"
+  },
+  "andrew-ng": {
+    "state": "disabled"
+  },
+  "derek-sivers": {
+    "state": "ok",
+    "items": 50,
+    "etag": "\"6b0a8f3a-2e141\"",
+    "modified": "Sat, 28 Nov 2026 08:22:18 GMT"
+  },
+  "cal-newport": {
+    "state": "ok",
+    "items": 8,
+    "etag": "W/\"3c0d906dee9f75652096ca5fe3e4ffab\"",
+    "modified": "Mon, 23 Nov 2026 11:00:00 GMT"
+  },
+  "james-clear": {
+    "state": "ok",
+    "items": 32,
+    "etag": null,
+    "modified": "Sun, 29 Nov 2026 23:48:32 GMT",
+    "config": "bc4cfbd2310eae30"
+  },
+  "seth-godin": {
+    "state": "ok",
+    "items": 10,
+    "etag": "W/\"c380aee3986ef053656458c2b94e43f2\"",
+    "modified": "Mon, 30 Nov 2026 10:03:00 GMT"
+  },
+  "morgan-housel": {
+    "state": "ok",
+    "items": 60,
+    "etag": "W/\"6b0456c8-3b84e\"",
+    "modified": "Mon, 23 Nov 2026 15:07:52 GMT",
+    "config": "fd87f8ec3f874d7c"
+  },
+  "paul-graham": {
+    "state": "ok",
+    "items": 60,
+    "etag": null,
+    "modified": null,
+    "config": "c7ae1bacb7746af7"
+  },
+  "patrick-collison": {
+    "state": "ok",
+    "items": 3,
+    "etag": "W/\"82d063b3d7631c84664d37fc2829f933\"",
+    "modified": "Wed, 25 Nov 2026 23:36:53 GMT",
+    "config": "d1faaeb7299b6782"
+  },
+  "sam-altman": {
+    "state": "ok",
+    "items": 29,
+    "etag": "\"99a0768d8f59e615fb37457b5c05f040\"",
+    "modified": null
+  },
+  "naval-ravikant": {
+    "state": "ok",
+    "items": 10,
+    "etag": "W/\"7868a43f1c8b9816463e6dfe6e1d7f8d\"",
+    "modified": "Fri, 03 Jul 2026 01:43:43 GMT"
+  },
+  "shane-parrish": {
+    "state": "ok",
+    "items": 20,
+    "etag": "W/\"bb8124f018e334afe5dbae0b7899d18b\"",
+    "modified": "Sun, 29 Nov 2026 17:18:32 GMT",
+    "config": "508f35440ebada94"
+  },
+  "annie-duke": {
+    "state": "ok",
+    "items": 10,
+    "etag": "W/\"bc01ff492766353c833abe98672f082d\"",
+    "modified": "Fri, 27 Nov 2026 20:46:54 GMT"
+  },
+  "richard-feynman": {
+    "state": "ok",
+    "items": 52,
+    "etag": null,
+    "modified": "Sun, 04 Oct 2026 21:11:01 GMT",
+    "config": "29b89ca8e89e6704"
+  },
+  "sean-carroll": {
+    "state": "error",
+    "config": "5adb2f1761074b98",
+    "error": "robots.txt HTTP 403"
+  },
+  "tyler-cowen": {
+    "state": "ok",
+    "items": 13,
+    "etag": "\"01228c2ea5b42202cd79f00112db8dcf\"",
+    "modified": "Mon, 30 Nov 2026 12:12:45 GMT"
+  },
+  "ben-thompson": {
+    "state": "ok",
+    "items": 10,
+    "etag": "W/\"dc27126810a03eabe2e4e56526f76434\"",
+    "modified": "Mon, 30 Nov 2026 11:01:12 GMT"
+  },
+  "gergely-orosz": {
+    "state": "ok",
+    "items": 20,
+    "etag": "W/\"b69b3-kAkz1ckAZxr7XQq9YJzfrwckP0g\"",
+    "modified": null,
+    "config": "85c054a47a28e49f"
+  }
+}

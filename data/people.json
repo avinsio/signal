@@ -1,0 +1,212 @@
+[
+  {
+    "id": "simon-willison",
+    "name": "Simon Willison",
+    "bio": "Writes about reusable software, databases and applied AI.",
+    "category": "engineering",
+    "website": "https://simonwillison.net/"
+  },
+  {
+    "id": "martin-fowler",
+    "name": "Martin Fowler",
+    "bio": "Writes about software design, refactoring and architecture.",
+    "category": "engineering",
+    "website": "https://martinfowler.com/"
+  },
+  {
+    "id": "julia-evans",
+    "name": "Julia Evans",
+    "bio": "Publishes visual explanations of programming tools and computer systems.",
+    "category": "engineering",
+    "website": "https://jvns.ca/"
+  },
+  {
+    "id": "dan-luu",
+    "name": "Dan Luu",
+    "bio": "Writes about systems engineering and software organizations.",
+    "category": "engineering",
+    "website": "https://danluu.com/"
+  },
+  {
+    "id": "jessie-frazelle",
+    "name": "Jessie Frazelle",
+    "bio": "Writes about containers, infrastructure and systems software.",
+    "category": "engineering",
+    "website": "https://blog.jessfraz.com/"
+  },
+  {
+    "id": "joel-spolsky",
+    "name": "Joel Spolsky",
+    "bio": "Writes about software development and running software teams.",
+    "category": "engineering",
+    "website": "https://www.joelonsoftware.com/"
+  },
+  {
+    "id": "eugene-yan",
+    "name": "Eugene Yan",
+    "bio": "Writes about machine learning systems in production.",
+    "category": "ai",
+    "website": "https://eugeneyan.com/"
+  },
+  {
+    "id": "chip-huyen",
+    "name": "Chip Huyen",
+    "bio": "Writes about machine learning systems and AI engineering.",
+    "category": "ai",
+    "website": "https://huyenchip.com/"
+  },
+  {
+    "id": "jeremy-howard",
+    "name": "Jeremy Howard",
+    "bio": "Co-founded fast.ai and publishes practical deep learning education.",
+    "category": "ai",
+    "website": "https://www.fast.ai/"
+  },
+  {
+    "id": "andrej-karpathy",
+    "name": "Andrej Karpathy",
+    "bio": "Publishes practical lessons on neural networks and language models.",
+    "category": "ai",
+    "website": "https://karpathy.ai/"
+  },
+  {
+    "id": "sebastian-raschka",
+    "name": "Sebastian Raschka",
+    "bio": "Publishes educational material about machine learning and language models.",
+    "category": "ai",
+    "website": "https://sebastianraschka.com/"
+  },
+  {
+    "id": "jay-alammar",
+    "name": "Jay Alammar",
+    "bio": "Publishes illustrated explanations of machine learning models.",
+    "category": "ai",
+    "website": "https://jalammar.github.io/"
+  },
+  {
+    "id": "lilian-weng",
+    "name": "Lilian Weng",
+    "bio": "Publishes technical explanations of machine learning research.",
+    "category": "ai",
+    "website": "https://lilianweng.github.io/"
+  },
+  {
+    "id": "andrew-ng",
+    "name": "Andrew Ng",
+    "bio": "Publishes a recurring letter on AI research, education and industry.",
+    "category": "ai",
+    "website": "https://www.andrewng.org/"
+  },
+  {
+    "id": "derek-sivers",
+    "name": "Derek Sivers",
+    "bio": "Writes short essays about living, learning and making choices.",
+    "category": "life",
+    "website": "https://sive.rs/"
+  },
+  {
+    "id": "cal-newport",
+    "name": "Cal Newport",
+    "bio": "Writes about attention, deliberate work and technology.",
+    "category": "learning",
+    "website": "https://calnewport.com/"
+  },
+  {
+    "id": "james-clear",
+    "name": "James Clear",
+    "bio": "Writes about habits and behavior change.",
+    "category": "learning",
+    "website": "https://jamesclear.com/"
+  },
+  {
+    "id": "seth-godin",
+    "name": "Seth Godin",
+    "bio": "Publishes essays about marketing, creative work and business.",
+    "category": "business",
+    "website": "https://seths.blog/"
+  },
+  {
+    "id": "morgan-housel",
+    "name": "Morgan Housel",
+    "bio": "Writes about money, risk and investing behavior.",
+    "category": "economics",
+    "website": "https://collabfund.com/blog/authors/morgan/"
+  },
+  {
+    "id": "paul-graham",
+    "name": "Paul Graham",
+    "bio": "Publishes essays on startups, writing and ambitious work.",
+    "category": "business",
+    "website": "https://www.paulgraham.com/"
+  },
+  {
+    "id": "patrick-collison",
+    "name": "Patrick Collison",
+    "bio": "Publishes essays and reading lists on progress, science and technology.",
+    "category": "business",
+    "website": "https://patrickcollison.com/"
+  },
+  {
+    "id": "sam-altman",
+    "name": "Sam Altman",
+    "bio": "Publishes essays about startups, technology and working on hard problems.",
+    "category": "business",
+    "website": "https://blog.samaltman.com/"
+  },
+  {
+    "id": "naval-ravikant",
+    "name": "Naval Ravikant",
+    "bio": "Publishes essays and conversations about work, judgment and life.",
+    "category": "life",
+    "website": "https://nav.al/"
+  },
+  {
+    "id": "shane-parrish",
+    "name": "Shane Parrish",
+    "bio": "Publishes Farnam Street, a site about decision-making and mental models.",
+    "category": "decision",
+    "website": "https://fs.blog/"
+  },
+  {
+    "id": "annie-duke",
+    "name": "Annie Duke",
+    "bio": "Writes about making decisions under uncertainty.",
+    "category": "decision",
+    "website": "https://www.annieduke.com/"
+  },
+  {
+    "id": "richard-feynman",
+    "name": "Richard Feynman",
+    "bio": "Physicist whose lectures are published online by Caltech.",
+    "category": "science",
+    "website": "https://www.feynmanlectures.caltech.edu/"
+  },
+  {
+    "id": "sean-carroll",
+    "name": "Sean Carroll",
+    "bio": "Hosts interviews on physics, philosophy and other fields of research.",
+    "category": "science",
+    "website": "https://www.preposterousuniverse.com/"
+  },
+  {
+    "id": "tyler-cowen",
+    "name": "Tyler Cowen",
+    "bio": "Writes about economics at Marginal Revolution.",
+    "category": "economics",
+    "website": "https://marginalrevolution.com/"
+  },
+  {
+    "id": "ben-thompson",
+    "name": "Ben Thompson",
+    "bio": "Writes about technology strategy and business models.",
+    "category": "economics",
+    "website": "https://stratechery.com/"
+  },
+  {
+    "id": "gergely-orosz",
+    "name": "Gergely Orosz",
+    "bio": "Writes about software engineering careers, teams and the tech industry.",
+    "category": "career",
+    "website": "https://newsletter.pragmaticengineer.com/"
+  }
+]
