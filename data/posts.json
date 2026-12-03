@@ -18,7 +18,7 @@
     ],
     "fetchedAt": "2026-11-30T12:13:31+00:00",
     "timelessScore": 79,
-    "score": 93.0,
+    "score": 92.9,
     "editorial": true
   },
   {
@@ -40,7 +40,7 @@
     ],
     "fetchedAt": "2026-11-30T12:13:31+00:00",
     "timelessScore": 75,
-    "score": 89.4,
+    "score": 89.3,
     "editorial": true
   },
   {
@@ -61,7 +61,7 @@
     ],
     "fetchedAt": "2026-11-30T12:13:31+00:00",
     "timelessScore": 61,
-    "score": 75.2,
+    "score": 75.1,
     "editorial": true
   },
   {
@@ -82,7 +82,7 @@
     ],
     "fetchedAt": "2026-11-30T12:13:31+00:00",
     "timelessScore": 61,
-    "score": 69.6,
+    "score": 69.5,
     "editorial": true
   },
   {
@@ -100,7 +100,7 @@
     "tags": [],
     "fetchedAt": "2026-11-30T12:13:31+00:00",
     "timelessScore": 51,
-    "score": 60.9
+    "score": 60.8
   },
   {
     "id": "9a3dd59eedd7ca07a615",
@@ -117,7 +117,7 @@
     "tags": [],
     "fetchedAt": "2026-11-30T12:13:31+00:00",
     "timelessScore": 51,
-    "score": 60.5
+    "score": 60.4
   },
   {
     "id": "bfc09c6374ef54e1d3ba",
@@ -136,7 +136,7 @@
     ],
     "fetchedAt": "2026-11-30T12:13:31+00:00",
     "timelessScore": 54,
-    "score": 58.4
+    "score": 58.3
   },
   {
     "id": "27c545eaddc903a8ee4f",
@@ -153,7 +153,7 @@
     "tags": [],
     "fetchedAt": "2026-11-30T12:13:31+00:00",
     "timelessScore": 51,
-    "score": 54.9
+    "score": 54.8
   },
   {
     "id": "e7e8cb3d14ff0aaf1fc5",
@@ -170,7 +170,7 @@
     "tags": [],
     "fetchedAt": "2026-12-02T10:58:26+00:00",
     "timelessScore": 40,
-    "score": 54.7
+    "score": 54.6
   },
   {
     "id": "815e9f76383a90122a5e",
@@ -189,7 +189,7 @@
     ],
     "fetchedAt": "2026-11-30T12:13:31+00:00",
     "timelessScore": 43,
-    "score": 54.6
+    "score": 54.5
   },
   {
     "id": "dd05f6b63cb654859afd",
@@ -206,7 +206,26 @@
     "tags": [],
     "fetchedAt": "2026-11-30T12:13:31+00:00",
     "timelessScore": 40,
-    "score": 54.6
+    "score": 54.5
+  },
+  {
+    "id": "1f7919489a4b91c52edc",
+    "title": "An Interview With AWS CEO Matt Garman About AWS’s Past and Future",
+    "url": "https://stratechery.com/2026/an-interview-with-aws-ceo-matt-garman-about-awss-past-and-future/",
+    "authorId": "ben-thompson",
+    "author": "Ben Thompson",
+    "sourceId": "ben-thompson",
+    "source": "Personal site",
+    "type": "Article",
+    "published": "2026-12-03",
+    "excerpt": "",
+    "category": "career",
+    "tags": [
+      "interview"
+    ],
+    "fetchedAt": "2026-12-03T15:07:53+00:00",
+    "timelessScore": 39,
+    "score": 54.0
   },
   {
     "id": "66148a7c4a0b0d4a2318",
@@ -223,7 +242,7 @@
     "tags": [],
     "fetchedAt": "2026-11-30T12:13:31+00:00",
     "timelessScore": 40,
-    "score": 54.1
+    "score": 54.0
   },
   {
     "id": "e59fe8be067f4ab68ffc",
@@ -240,7 +259,7 @@
     "tags": [],
     "fetchedAt": "2026-11-30T12:13:31+00:00",
     "timelessScore": 40,
-    "score": 54.1
+    "score": 54.0
   },
   {
     "id": "a2a8be579621ccf26cee",
@@ -257,7 +276,7 @@
     "tags": [],
     "fetchedAt": "2026-11-30T12:13:31+00:00",
     "timelessScore": 40,
-    "score": 53.8
+    "score": 53.7
   },
   {
     "id": "e02c72965abff15b4e34",
@@ -274,7 +293,7 @@
     "tags": [],
     "fetchedAt": "2026-11-30T12:13:31+00:00",
     "timelessScore": 40,
-    "score": 53.7
+    "score": 53.6
   },
   {
     "id": "2571fee31f7ca5c13f0f",
@@ -293,7 +312,7 @@
     ],
     "fetchedAt": "2026-11-30T12:13:31+00:00",
     "timelessScore": 39,
-    "score": 53.6
+    "score": 53.5
   },
   {
     "id": "aec0a86d57abedbc6142",
@@ -310,7 +329,7 @@
     "tags": [],
     "fetchedAt": "2026-11-30T12:13:31+00:00",
     "timelessScore": 55,
-    "score": 53.6
+    "score": 53.5
   },
   {
     "id": "9e24bec0316d82cc334b",
@@ -327,7 +346,7 @@
     "tags": [],
     "fetchedAt": "2026-11-30T12:13:31+00:00",
     "timelessScore": 40,
-    "score": 53.5
+    "score": 53.4
   },
   {
     "id": "64519f092bc7064f49de",
@@ -344,7 +363,7 @@
     "tags": [],
     "fetchedAt": "2026-11-30T12:13:31+00:00",
     "timelessScore": 40,
-    "score": 53.4
+    "score": 53.3
   },
   {
     "id": "a339a892849fa448a88f",
@@ -361,7 +380,7 @@
     "tags": [],
     "fetchedAt": "2026-11-30T12:13:31+00:00",
     "timelessScore": 40,
-    "score": 53.0
+    "score": 52.9
   },
   {
     "id": "0310b84c42d2c9707433",
@@ -378,7 +397,7 @@
     "tags": [],
     "fetchedAt": "2026-11-30T12:13:31+00:00",
     "timelessScore": 51,
-    "score": 52.8
+    "score": 52.7
   },
   {
     "id": "2e4e7f856e83e949d094",
@@ -395,7 +414,7 @@
     "tags": [],
     "fetchedAt": "2026-11-30T12:13:31+00:00",
     "timelessScore": 40,
-    "score": 52.8
+    "score": 52.7
   },
   {
     "id": "e05115fe9bc7cc152776",
@@ -412,7 +431,7 @@
     "tags": [],
     "fetchedAt": "2026-11-30T12:13:31+00:00",
     "timelessScore": 40,
-    "score": 52.8
+    "score": 52.7
   },
   {
     "id": "90a7c6c68834d6068843",
@@ -431,7 +450,7 @@
     ],
     "fetchedAt": "2026-11-30T12:13:31+00:00",
     "timelessScore": 39,
-    "score": 52.7
+    "score": 52.6
   },
   {
     "id": "a27c61ec7283c97dad4e",
@@ -450,7 +469,7 @@
     ],
     "fetchedAt": "2026-11-30T12:13:31+00:00",
     "timelessScore": 39,
-    "score": 52.7
+    "score": 52.6
   },
   {
     "id": "cfd192eda4f22e6c6e73",
@@ -467,7 +486,7 @@
     "tags": [],
     "fetchedAt": "2026-11-30T12:13:31+00:00",
     "timelessScore": 40,
-    "score": 52.7
+    "score": 52.6
   },
   {
     "id": "ffd0277ad7cd64c27c62",
@@ -484,7 +503,7 @@
     "tags": [],
     "fetchedAt": "2026-11-30T12:13:31+00:00",
     "timelessScore": 40,
-    "score": 52.7
+    "score": 52.6
   },
   {
     "id": "f1a111e72742f0df3d87",
@@ -501,7 +520,7 @@
     "tags": [],
     "fetchedAt": "2026-11-30T12:13:31+00:00",
     "timelessScore": 40,
-    "score": 52.1
+    "score": 52.0
   },
   {
     "id": "93776c9c2a6b392fe84f",
@@ -518,7 +537,7 @@
     "tags": [],
     "fetchedAt": "2026-11-30T12:13:31+00:00",
     "timelessScore": 40,
-    "score": 52.0
+    "score": 51.9
   },
   {
     "id": "7f577f4b01c6fc58e5ce",
@@ -535,7 +554,7 @@
     "tags": [],
     "fetchedAt": "2026-11-30T12:13:31+00:00",
     "timelessScore": 40,
-    "score": 51.5
+    "score": 51.4
   },
   {
     "id": "f10c14217170b02a480e",
@@ -552,7 +571,160 @@
     "tags": [],
     "fetchedAt": "2026-11-30T12:13:31+00:00",
     "timelessScore": 40,
-    "score": 51.5
+    "score": 51.4
+  },
+  {
+    "id": "10664d523bf55595919c",
+    "title": "Solve for the (Haitian) equilibrium?",
+    "url": "https://marginalrevolution.com/marginalrevolution/2026/12/solve-for-the-haitian-equilibrium-2.html",
+    "authorId": "tyler-cowen",
+    "author": "Tyler Cowen",
+    "sourceId": "tyler-cowen",
+    "source": "Personal site",
+    "type": "Article",
+    "published": "2026-12-03",
+    "excerpt": "",
+    "category": "economics",
+    "tags": [],
+    "fetchedAt": "2026-12-03T15:07:53+00:00",
+    "timelessScore": 36,
+    "score": 51.0
+  },
+  {
+    "id": "1b94be70eb23b083fba2",
+    "title": "Podcast with Shruti Rajagopalan",
+    "url": "https://marginalrevolution.com/marginalrevolution/2026/12/podcast-with-shruti-rajagopalan.html",
+    "authorId": "tyler-cowen",
+    "author": "Tyler Cowen",
+    "sourceId": "tyler-cowen",
+    "source": "Personal site",
+    "type": "Article",
+    "published": "2026-12-03",
+    "excerpt": "",
+    "category": "economics",
+    "tags": [],
+    "fetchedAt": "2026-12-03T15:07:53+00:00",
+    "timelessScore": 36,
+    "score": 51.0
+  },
+  {
+    "id": "2206f5998bec9e11428e",
+    "title": "What does it want?",
+    "url": "https://seths.blog/2026/12/what-does-it-want-2/",
+    "authorId": "seth-godin",
+    "author": "Seth Godin",
+    "sourceId": "seth-godin",
+    "source": "Personal site",
+    "type": "Article",
+    "published": "2026-12-03",
+    "excerpt": "",
+    "category": "business",
+    "tags": [],
+    "fetchedAt": "2026-12-03T15:07:53+00:00",
+    "timelessScore": 36,
+    "score": 51.0
+  },
+  {
+    "id": "773016462896d1f12610",
+    "title": "Emergent Ventures, 61st cohort",
+    "url": "https://marginalrevolution.com/marginalrevolution/2026/12/emergent-ventures-61st-cohort.html",
+    "authorId": "tyler-cowen",
+    "author": "Tyler Cowen",
+    "sourceId": "tyler-cowen",
+    "source": "Personal site",
+    "type": "Article",
+    "published": "2026-12-03",
+    "excerpt": "",
+    "category": "economics",
+    "tags": [],
+    "fetchedAt": "2026-12-03T15:07:53+00:00",
+    "timelessScore": 36,
+    "score": 51.0
+  },
+  {
+    "id": "a9ffaceac579e357b957",
+    "title": "Ron Johnson: Building the Apple Store with Steve Jobs",
+    "url": "https://fs.blog/knowledge-project-podcast/ron-johnson/",
+    "authorId": "shane-parrish",
+    "author": "Shane Parrish",
+    "sourceId": "shane-parrish",
+    "source": "Personal site",
+    "type": "Podcast",
+    "published": "2026-12-03",
+    "excerpt": "",
+    "category": "decision",
+    "tags": [],
+    "fetchedAt": "2026-12-03T15:07:53+00:00",
+    "timelessScore": 36,
+    "score": 51.0
+  },
+  {
+    "id": "e08cdbf757e6740f2446",
+    "title": "The cryptography rumors?",
+    "url": "https://marginalrevolution.com/marginalrevolution/2026/12/the-cryptography-rumors.html",
+    "authorId": "tyler-cowen",
+    "author": "Tyler Cowen",
+    "sourceId": "tyler-cowen",
+    "source": "Personal site",
+    "type": "Article",
+    "published": "2026-12-03",
+    "excerpt": "",
+    "category": "economics",
+    "tags": [],
+    "fetchedAt": "2026-12-03T15:07:53+00:00",
+    "timelessScore": 36,
+    "score": 51.0
+  },
+  {
+    "id": "0c64bb0d687ef1ad85a8",
+    "title": "AI will help fix some of the problems with the internet",
+    "url": "https://marginalrevolution.com/marginalrevolution/2026/12/ai-will-help-fix-some-of-the-problems-with-the-internet.html",
+    "authorId": "tyler-cowen",
+    "author": "Tyler Cowen",
+    "sourceId": "tyler-cowen",
+    "source": "Personal site",
+    "type": "Article",
+    "published": "2026-12-02",
+    "excerpt": "",
+    "category": "economics",
+    "tags": [],
+    "fetchedAt": "2026-12-03T15:07:53+00:00",
+    "timelessScore": 36,
+    "score": 50.9
+  },
+  {
+    "id": "22357cf39176ddb66b01",
+    "title": "AWS re:Invent, Structural Security, Ergo",
+    "url": "https://stratechery.com/2026/aws-reinvent-structural-security-containing-agents/",
+    "authorId": "ben-thompson",
+    "author": "Ben Thompson",
+    "sourceId": "ben-thompson",
+    "source": "Personal site",
+    "type": "Article",
+    "published": "2026-12-02",
+    "excerpt": "",
+    "category": "economics",
+    "tags": [],
+    "fetchedAt": "2026-12-03T15:07:53+00:00",
+    "timelessScore": 36,
+    "score": 50.9
+  },
+  {
+    "id": "896c9d39300eb3794b77",
+    "title": "How Ramp builds with AI",
+    "url": "https://newsletter.pragmaticengineer.com/p/how-ramp-builds-with-ai",
+    "authorId": "gergely-orosz",
+    "author": "Gergely Orosz",
+    "sourceId": "gergely-orosz",
+    "source": "Personal site",
+    "type": "Newsletter",
+    "published": "2026-12-02",
+    "excerpt": "",
+    "category": "career",
+    "tags": [],
+    "fetchedAt": "2026-12-03T15:07:53+00:00",
+    "timelessScore": 36,
+    "score": 50.9
   },
   {
     "id": "9943b1762854d5df10a6",
@@ -569,7 +741,7 @@
     "tags": [],
     "fetchedAt": "2026-12-02T10:58:26+00:00",
     "timelessScore": 36,
-    "score": 51.0
+    "score": 50.9
   },
   {
     "id": "a4a356eceea318f99b63",
@@ -586,7 +758,7 @@
     "tags": [],
     "fetchedAt": "2026-12-02T10:58:26+00:00",
     "timelessScore": 36,
-    "score": 51.0
+    "score": 50.9
   },
   {
     "id": "aca2c5b93a77a2f29094",
@@ -603,7 +775,7 @@
     "tags": [],
     "fetchedAt": "2026-12-02T10:58:26+00:00",
     "timelessScore": 36,
-    "score": 51.0
+    "score": 50.9
   },
   {
     "id": "5cda52d464b0c2e55e38",
@@ -620,7 +792,7 @@
     "tags": [],
     "fetchedAt": "2026-12-01T08:35:27+00:00",
     "timelessScore": 36,
-    "score": 50.9
+    "score": 50.8
   },
   {
     "id": "a09f83c8ad0816e459ba",
@@ -637,7 +809,7 @@
     "tags": [],
     "fetchedAt": "2026-12-02T10:58:26+00:00",
     "timelessScore": 36,
-    "score": 50.9
+    "score": 50.8
   },
   {
     "id": "b01b4137c588dac4a52e",
@@ -654,7 +826,7 @@
     "tags": [],
     "fetchedAt": "2026-12-02T10:58:26+00:00",
     "timelessScore": 36,
-    "score": 50.9
+    "score": 50.8
   },
   {
     "id": "be528e562cbf2f4c5814",
@@ -671,7 +843,7 @@
     "tags": [],
     "fetchedAt": "2026-12-02T10:58:26+00:00",
     "timelessScore": 36,
-    "score": 50.9
+    "score": 50.8
   },
   {
     "id": "d38d04405b95c96c72d5",
@@ -688,7 +860,7 @@
     "tags": [],
     "fetchedAt": "2026-12-02T10:58:26+00:00",
     "timelessScore": 36,
-    "score": 50.9
+    "score": 50.8
   },
   {
     "id": "d7ece91466dc9acb4320",
@@ -705,7 +877,7 @@
     "tags": [],
     "fetchedAt": "2026-12-01T08:35:27+00:00",
     "timelessScore": 36,
-    "score": 50.9
+    "score": 50.8
   },
   {
     "id": "5d152f712186dcb0fffd",
@@ -722,7 +894,7 @@
     "tags": [],
     "fetchedAt": "2026-11-30T12:13:31+00:00",
     "timelessScore": 36,
-    "score": 50.8
+    "score": 50.7
   },
   {
     "id": "7dd40b195e21bd7dab71",
@@ -739,7 +911,7 @@
     "tags": [],
     "fetchedAt": "2026-11-30T12:13:31+00:00",
     "timelessScore": 36,
-    "score": 50.8
+    "score": 50.7
   },
   {
     "id": "90b3ee32e535d3f3ee69",
@@ -756,7 +928,7 @@
     "tags": [],
     "fetchedAt": "2026-11-30T12:13:31+00:00",
     "timelessScore": 36,
-    "score": 50.8
+    "score": 50.7
   },
   {
     "id": "ebf3022769d5aa335498",
@@ -773,7 +945,7 @@
     "tags": [],
     "fetchedAt": "2026-11-30T12:13:31+00:00",
     "timelessScore": 40,
-    "score": 50.8
+    "score": 50.7
   },
   {
     "id": "fdff01248087d9f8ecc0",
@@ -790,7 +962,7 @@
     "tags": [],
     "fetchedAt": "2026-11-30T12:13:31+00:00",
     "timelessScore": 36,
-    "score": 50.8
+    "score": 50.7
   },
   {
     "id": "0833e9bca7740f8629a9",
@@ -807,7 +979,7 @@
     "tags": [],
     "fetchedAt": "2026-11-30T12:13:31+00:00",
     "timelessScore": 36,
-    "score": 50.7
+    "score": 50.6
   },
   {
     "id": "367beb45f9da8397d60d",
@@ -824,7 +996,7 @@
     "tags": [],
     "fetchedAt": "2026-11-30T12:13:31+00:00",
     "timelessScore": 36,
-    "score": 50.7
+    "score": 50.6
   },
   {
     "id": "6bce2467a2e1d4ab4a29",
@@ -841,7 +1013,7 @@
     "tags": [],
     "fetchedAt": "2026-11-30T12:13:31+00:00",
     "timelessScore": 36,
-    "score": 50.7
+    "score": 50.6
   },
   {
     "id": "7fa30abfca2c7ff1033a",
@@ -858,7 +1030,7 @@
     "tags": [],
     "fetchedAt": "2026-11-30T12:13:31+00:00",
     "timelessScore": 40,
-    "score": 50.7
+    "score": 50.6
   },
   {
     "id": "7fe1a93f4c6da787e589",
@@ -875,7 +1047,7 @@
     "tags": [],
     "fetchedAt": "2026-11-30T12:13:31+00:00",
     "timelessScore": 36,
-    "score": 50.7
+    "score": 50.6
   },
   {
     "id": "d1663b84e6b058081dae",
@@ -894,7 +1066,7 @@
     ],
     "fetchedAt": "2026-11-30T12:13:31+00:00",
     "timelessScore": 39,
-    "score": 50.7
+    "score": 50.6
   },
   {
     "id": "0baf186d2de3cd161af9",
@@ -911,7 +1083,7 @@
     "tags": [],
     "fetchedAt": "2026-11-30T12:13:31+00:00",
     "timelessScore": 36,
-    "score": 50.6
+    "score": 50.5
   },
   {
     "id": "7028a6f71cbeebbf89a2",
@@ -928,7 +1100,7 @@
     "tags": [],
     "fetchedAt": "2026-11-30T12:13:31+00:00",
     "timelessScore": 36,
-    "score": 50.6
+    "score": 50.5
   },
   {
     "id": "f3e605b342bf89e2a033",
@@ -945,7 +1117,7 @@
     "tags": [],
     "fetchedAt": "2026-11-30T12:13:31+00:00",
     "timelessScore": 40,
-    "score": 50.6
+    "score": 50.5
   },
   {
     "id": "3c3075f70a022f4d01df",
@@ -962,7 +1134,7 @@
     "tags": [],
     "fetchedAt": "2026-11-30T12:13:31+00:00",
     "timelessScore": 36,
-    "score": 50.5
+    "score": 50.4
   },
   {
     "id": "d97a7c9bb494efdaa66f",
@@ -979,7 +1151,7 @@
     "tags": [],
     "fetchedAt": "2026-11-30T12:13:31+00:00",
     "timelessScore": 36,
-    "score": 50.5
+    "score": 50.4
   },
   {
     "id": "e9ff1742db4cdf7c897d",
@@ -996,7 +1168,7 @@
     "tags": [],
     "fetchedAt": "2026-11-30T12:13:31+00:00",
     "timelessScore": 36,
-    "score": 50.5
+    "score": 50.4
   },
   {
     "id": "9209ba6f0e6a37025df3",
@@ -1013,7 +1185,7 @@
     "tags": [],
     "fetchedAt": "2026-11-30T12:13:31+00:00",
     "timelessScore": 36,
-    "score": 50.4
+    "score": 50.3
   },
   {
     "id": "da8f90811804f9043782",
@@ -1030,7 +1202,7 @@
     "tags": [],
     "fetchedAt": "2026-11-30T12:13:31+00:00",
     "timelessScore": 36,
-    "score": 50.4
+    "score": 50.3
   },
   {
     "id": "ea1dd28d8e95e3834991",
@@ -1047,7 +1219,7 @@
     "tags": [],
     "fetchedAt": "2026-11-30T12:13:31+00:00",
     "timelessScore": 36,
-    "score": 50.4
+    "score": 50.3
   },
   {
     "id": "afa69a2cea6903b9002e",
@@ -1064,7 +1236,7 @@
     "tags": [],
     "fetchedAt": "2026-11-30T12:13:31+00:00",
     "timelessScore": 36,
-    "score": 50.3
+    "score": 50.2
   },
   {
     "id": "cbbac7c3e4543d8e26ad",
@@ -1081,7 +1253,7 @@
     "tags": [],
     "fetchedAt": "2026-11-30T12:13:31+00:00",
     "timelessScore": 36,
-    "score": 50.3
+    "score": 50.2
   },
   {
     "id": "021113ea2e1070ab7d37",
@@ -1098,7 +1270,7 @@
     "tags": [],
     "fetchedAt": "2026-11-30T12:13:31+00:00",
     "timelessScore": 36,
-    "score": 50.2
+    "score": 50.1
   },
   {
     "id": "d069bae080393ee0d36c",
@@ -1115,7 +1287,7 @@
     "tags": [],
     "fetchedAt": "2026-11-30T12:13:31+00:00",
     "timelessScore": 36,
-    "score": 50.2
+    "score": 50.1
   },
   {
     "id": "dc798caa487b731e02db",
@@ -1132,7 +1304,7 @@
     "tags": [],
     "fetchedAt": "2026-11-30T12:13:31+00:00",
     "timelessScore": 36,
-    "score": 50.2
+    "score": 50.1
   },
   {
     "id": "5d52ee1bd253bc81fb4d",
@@ -1149,7 +1321,7 @@
     "tags": [],
     "fetchedAt": "2026-11-30T12:13:31+00:00",
     "timelessScore": 36,
-    "score": 50.1
+    "score": 50.0
   },
   {
     "id": "8633e0599a69a86d23b8",
@@ -1166,7 +1338,7 @@
     "tags": [],
     "fetchedAt": "2026-11-30T12:13:31+00:00",
     "timelessScore": 36,
-    "score": 50.1
+    "score": 50.0
   },
   {
     "id": "f3ee4826cd02cd5d2bc0",
@@ -1183,7 +1355,7 @@
     "tags": [],
     "fetchedAt": "2026-11-30T12:13:31+00:00",
     "timelessScore": 36,
-    "score": 50.1
+    "score": 50.0
   },
   {
     "id": "901eddfa61b84a5e35f1",
@@ -1200,7 +1372,7 @@
     "tags": [],
     "fetchedAt": "2026-11-30T12:13:31+00:00",
     "timelessScore": 40,
-    "score": 49.9
+    "score": 49.8
   },
   {
     "id": "10e3701825a17c31e85f",
@@ -1217,7 +1389,7 @@
     "tags": [],
     "fetchedAt": "2026-11-30T12:13:31+00:00",
     "timelessScore": 36,
-    "score": 49.8
+    "score": 49.7
   },
   {
     "id": "f940ebc8ce1254afa5c8",
@@ -1234,7 +1406,7 @@
     "tags": [],
     "fetchedAt": "2026-11-30T12:13:31+00:00",
     "timelessScore": 36,
-    "score": 49.8
+    "score": 49.7
   },
   {
     "id": "6bdd117d6a37820da467",
@@ -1251,7 +1423,7 @@
     "tags": [],
     "fetchedAt": "2026-11-30T12:13:31+00:00",
     "timelessScore": 36,
-    "score": 49.7
+    "score": 49.6
   },
   {
     "id": "305ba874f36ffe291e11",
@@ -1268,7 +1440,7 @@
     "tags": [],
     "fetchedAt": "2026-11-30T12:13:31+00:00",
     "timelessScore": 40,
-    "score": 49.6
+    "score": 49.5
   },
   {
     "id": "6933709086a64dbc9d6c",
@@ -1285,7 +1457,7 @@
     "tags": [],
     "fetchedAt": "2026-11-30T12:13:31+00:00",
     "timelessScore": 36,
-    "score": 49.6
+    "score": 49.5
   },
   {
     "id": "8f48c3599f5e6e237507",
@@ -1302,7 +1474,7 @@
     "tags": [],
     "fetchedAt": "2026-11-30T12:13:31+00:00",
     "timelessScore": 36,
-    "score": 49.6
+    "score": 49.5
   },
   {
     "id": "0d6609eafd66d0b2acd4",
@@ -1319,7 +1491,7 @@
     "tags": [],
     "fetchedAt": "2026-11-30T12:13:31+00:00",
     "timelessScore": 36,
-    "score": 49.5
+    "score": 49.4
   },
   {
     "id": "1a8f9f296400ca92f34b",
@@ -1336,7 +1508,7 @@
     "tags": [],
     "fetchedAt": "2026-11-30T12:13:31+00:00",
     "timelessScore": 36,
-    "score": 49.5
+    "score": 49.4
   },
   {
     "id": "231befe88d753d0247c6",
@@ -1353,7 +1525,7 @@
     "tags": [],
     "fetchedAt": "2026-11-30T12:13:31+00:00",
     "timelessScore": 40,
-    "score": 49.4
+    "score": 49.3
   },
   {
     "id": "6ab5d7679dc03dec209a",
@@ -1370,7 +1542,7 @@
     "tags": [],
     "fetchedAt": "2026-11-30T12:13:31+00:00",
     "timelessScore": 36,
-    "score": 49.4
+    "score": 49.3
   },
   {
     "id": "de53e4a44e16b68fa708",
@@ -1387,7 +1559,7 @@
     "tags": [],
     "fetchedAt": "2026-11-30T12:13:31+00:00",
     "timelessScore": 36,
-    "score": 49.4
+    "score": 49.3
   },
   {
     "id": "a8c31212cb6102bdc76a",
@@ -1404,7 +1576,7 @@
     "tags": [],
     "fetchedAt": "2026-11-30T12:13:31+00:00",
     "timelessScore": 51,
-    "score": 49.3
+    "score": 49.2
   },
   {
     "id": "eba8c0480eb85e20e492",
@@ -1421,7 +1593,7 @@
     "tags": [],
     "fetchedAt": "2026-11-30T12:13:31+00:00",
     "timelessScore": 36,
-    "score": 49.3
+    "score": 49.2
   },
   {
     "id": "fafe571b74e06e1fdde7",
@@ -1438,7 +1610,7 @@
     "tags": [],
     "fetchedAt": "2026-11-30T12:13:31+00:00",
     "timelessScore": 40,
-    "score": 49.2
+    "score": 49.1
   },
   {
     "id": "8082c3be4d4acc366ec6",
@@ -1455,7 +1627,7 @@
     "tags": [],
     "fetchedAt": "2026-11-30T12:13:31+00:00",
     "timelessScore": 36,
-    "score": 49.1
+    "score": 49.0
   },
   {
     "id": "153fefdefb20d2038125",
@@ -1472,7 +1644,7 @@
     "tags": [],
     "fetchedAt": "2026-11-30T12:13:31+00:00",
     "timelessScore": 36,
-    "score": 49.0
+    "score": 48.9
   },
   {
     "id": "345f1755705d282a19e9",
@@ -1489,7 +1661,7 @@
     "tags": [],
     "fetchedAt": "2026-11-30T12:13:31+00:00",
     "timelessScore": 40,
-    "score": 49.0
+    "score": 48.9
   },
   {
     "id": "bf6eb052113b0f48ffb3",
@@ -1506,7 +1678,7 @@
     "tags": [],
     "fetchedAt": "2026-11-30T12:13:31+00:00",
     "timelessScore": 36,
-    "score": 48.8
+    "score": 48.7
   },
   {
     "id": "b0d89f54194f5b07e9ed",
@@ -1523,7 +1695,7 @@
     "tags": [],
     "fetchedAt": "2026-11-30T12:13:31+00:00",
     "timelessScore": 55,
-    "score": 48.7
+    "score": 48.6
   },
   {
     "id": "d3b185d971abc0ead807",
@@ -1540,7 +1712,7 @@
     "tags": [],
     "fetchedAt": "2026-11-30T12:13:31+00:00",
     "timelessScore": 40,
-    "score": 48.6
+    "score": 48.5
   },
   {
     "id": "e9af4baca2be20215ead",
@@ -1557,7 +1729,7 @@
     "tags": [],
     "fetchedAt": "2026-11-30T12:13:31+00:00",
     "timelessScore": 40,
-    "score": 48.6
+    "score": 48.5
   },
   {
     "id": "d2e20e0276b7fef9b07e",
@@ -1574,7 +1746,7 @@
     "tags": [],
     "fetchedAt": "2026-11-30T12:13:31+00:00",
     "timelessScore": 40,
-    "score": 48.5
+    "score": 48.4
   },
   {
     "id": "d7c5b3bb5fb6a6485a36",
@@ -1591,7 +1763,7 @@
     "tags": [],
     "fetchedAt": "2026-11-30T12:13:31+00:00",
     "timelessScore": 36,
-    "score": 48.4
+    "score": 48.3
   },
   {
     "id": "6295c7899ef21b249e4d",
@@ -1608,7 +1780,7 @@
     "tags": [],
     "fetchedAt": "2026-11-30T12:13:31+00:00",
     "timelessScore": 36,
-    "score": 48.3
+    "score": 48.2
   },
   {
     "id": "6ffd409a246673325b2b",
@@ -1625,7 +1797,7 @@
     "tags": [],
     "fetchedAt": "2026-11-30T12:13:31+00:00",
     "timelessScore": 36,
-    "score": 48.3
+    "score": 48.2
   },
   {
     "id": "ac72661626b3e27b9472",
@@ -1642,7 +1814,7 @@
     "tags": [],
     "fetchedAt": "2026-11-30T12:13:31+00:00",
     "timelessScore": 36,
-    "score": 48.3
+    "score": 48.2
   },
   {
     "id": "5dce93a1c80371a21a7f",
@@ -1659,7 +1831,7 @@
     "tags": [],
     "fetchedAt": "2026-11-30T12:13:31+00:00",
     "timelessScore": 40,
-    "score": 48.1
+    "score": 48.0
   },
   {
     "id": "89c8baa8c00d43ec0a1e",
@@ -1676,7 +1848,7 @@
     "tags": [],
     "fetchedAt": "2026-11-30T12:13:31+00:00",
     "timelessScore": 36,
-    "score": 48.1
+    "score": 48.0
   },
   {
     "id": "254d845fc8e9f80effd8",
@@ -1693,7 +1865,7 @@
     "tags": [],
     "fetchedAt": "2026-11-30T12:19:16+00:00",
     "timelessScore": 36,
-    "score": 48.0
+    "score": 47.9
   },
   {
     "id": "b2526eec17925bdfbacd",
@@ -1712,7 +1884,7 @@
     ],
     "fetchedAt": "2026-11-30T12:13:31+00:00",
     "timelessScore": 39,
-    "score": 47.8
+    "score": 47.7
   },
   {
     "id": "afd3a639376ffaede644",
@@ -1729,7 +1901,7 @@
     "tags": [],
     "fetchedAt": "2026-11-30T12:13:31+00:00",
     "timelessScore": 36,
-    "score": 47.6
+    "score": 47.5
   },
   {
     "id": "ffc191e430349a618395",
@@ -1746,7 +1918,7 @@
     "tags": [],
     "fetchedAt": "2026-11-30T12:13:31+00:00",
     "timelessScore": 36,
-    "score": 47.6
+    "score": 47.5
   },
   {
     "id": "65bf7f4a7a387b55d0bf",
@@ -1763,7 +1935,7 @@
     "tags": [],
     "fetchedAt": "2026-11-30T12:13:31+00:00",
     "timelessScore": 36,
-    "score": 47.4
+    "score": 47.3
   },
   {
     "id": "d57f5928adacdd34268d",
@@ -1780,7 +1952,7 @@
     "tags": [],
     "fetchedAt": "2026-11-30T12:13:31+00:00",
     "timelessScore": 40,
-    "score": 47.3
+    "score": 47.2
   },
   {
     "id": "42532ee811b2ffa8d89a",
@@ -1797,7 +1969,7 @@
     "tags": [],
     "fetchedAt": "2026-11-30T12:19:16+00:00",
     "timelessScore": 36,
-    "score": 47.1
+    "score": 47.0
   },
   {
     "id": "da8785cc5779f5c99a94",
@@ -1814,7 +1986,7 @@
     "tags": [],
     "fetchedAt": "2026-11-30T12:13:31+00:00",
     "timelessScore": 36,
-    "score": 47.1
+    "score": 47.0
   },
   {
     "id": "024b6d5676cabf00df37",
@@ -1831,7 +2003,7 @@
     "tags": [],
     "fetchedAt": "2026-11-30T12:13:31+00:00",
     "timelessScore": 36,
-    "score": 46.9
+    "score": 46.8
   },
   {
     "id": "47fe7477518d2d585bdf",
@@ -1848,7 +2020,7 @@
     "tags": [],
     "fetchedAt": "2026-11-30T12:13:31+00:00",
     "timelessScore": 36,
-    "score": 46.9
+    "score": 46.8
   },
   {
     "id": "7736181887ba1695b776",
@@ -1865,7 +2037,7 @@
     "tags": [],
     "fetchedAt": "2026-11-30T12:13:31+00:00",
     "timelessScore": 36,
-    "score": 46.8
+    "score": 46.7
   },
   {
     "id": "1180ceca64880552d6cc",
@@ -1882,7 +2054,7 @@
     "tags": [],
     "fetchedAt": "2026-11-30T12:13:31+00:00",
     "timelessScore": 40,
-    "score": 46.7
+    "score": 46.6
   },
   {
     "id": "b9a03b46a4b1fe5c2233",
@@ -1899,7 +2071,7 @@
     "tags": [],
     "fetchedAt": "2026-11-30T12:13:31+00:00",
     "timelessScore": 36,
-    "score": 46.7
+    "score": 46.6
   },
   {
     "id": "ef63da359b8a7776d5ef",
@@ -1916,7 +2088,7 @@
     "tags": [],
     "fetchedAt": "2026-11-30T12:13:31+00:00",
     "timelessScore": 40,
-    "score": 46.6
+    "score": 46.5
   },
   {
     "id": "73d164d48488f1d858c1",
@@ -1933,7 +2105,7 @@
     "tags": [],
     "fetchedAt": "2026-11-30T12:13:31+00:00",
     "timelessScore": 40,
-    "score": 46.5
+    "score": 46.4
   },
   {
     "id": "01abc1b8f6e13ac07dd0",
@@ -1950,7 +2122,7 @@
     "tags": [],
     "fetchedAt": "2026-11-30T12:13:31+00:00",
     "timelessScore": 40,
-    "score": 46.4
+    "score": 46.3
   },
   {
     "id": "16eade9d2216c89c4c6b",
@@ -1967,7 +2139,7 @@
     "tags": [],
     "fetchedAt": "2026-11-30T12:13:31+00:00",
     "timelessScore": 36,
-    "score": 46.2
+    "score": 46.1
   },
   {
     "id": "4e22e3d6436deca5fa28",
@@ -1984,7 +2156,7 @@
     "tags": [],
     "fetchedAt": "2026-11-30T12:13:31+00:00",
     "timelessScore": 36,
-    "score": 46.1
+    "score": 46.0
   },
   {
     "id": "3f0dce35e1ff24685b59",
@@ -2001,7 +2173,7 @@
     "tags": [],
     "fetchedAt": "2026-11-30T12:13:31+00:00",
     "timelessScore": 36,
-    "score": 46.0
+    "score": 45.9
   },
   {
     "id": "71c0bbd3f4af7cb51afc",
@@ -2018,7 +2190,7 @@
     "tags": [],
     "fetchedAt": "2026-11-30T12:13:31+00:00",
     "timelessScore": 40,
-    "score": 46.0
+    "score": 45.9
   },
   {
     "id": "1637cad8fb067e70b866",
@@ -2035,7 +2207,7 @@
     "tags": [],
     "fetchedAt": "2026-11-30T12:13:31+00:00",
     "timelessScore": 40,
-    "score": 45.9
+    "score": 45.8
   },
   {
     "id": "f361fa5fea4f93757805",
@@ -2052,7 +2224,7 @@
     "tags": [],
     "fetchedAt": "2026-11-30T12:13:31+00:00",
     "timelessScore": 40,
-    "score": 45.7
+    "score": 45.6
   },
   {
     "id": "f13f0db1f128bffc0920",
@@ -2069,7 +2241,7 @@
     "tags": [],
     "fetchedAt": "2026-11-30T12:13:31+00:00",
     "timelessScore": 36,
-    "score": 45.6
+    "score": 45.5
   },
   {
     "id": "3c3bfa327de006380ea5",
@@ -2086,7 +2258,7 @@
     "tags": [],
     "fetchedAt": "2026-11-30T12:13:31+00:00",
     "timelessScore": 36,
-    "score": 44.6
+    "score": 44.5
   },
   {
     "id": "be7ba5a88c7d71827b07",
@@ -2103,7 +2275,7 @@
     "tags": [],
     "fetchedAt": "2026-11-30T12:13:31+00:00",
     "timelessScore": 40,
-    "score": 44.4
+    "score": 44.3
   },
   {
     "id": "f86fb9777ea6f7628bac",
@@ -2120,7 +2292,7 @@
     "tags": [],
     "fetchedAt": "2026-11-30T12:13:31+00:00",
     "timelessScore": 36,
-    "score": 44.4
+    "score": 44.3
   },
   {
     "id": "73525842320f2b4f6b0a",
@@ -2137,7 +2309,7 @@
     "tags": [],
     "fetchedAt": "2026-11-30T12:13:31+00:00",
     "timelessScore": 36,
-    "score": 44.1
+    "score": 44.0
   },
   {
     "id": "061cd298eb9b62ee8f1f",
@@ -2154,7 +2326,7 @@
     "tags": [],
     "fetchedAt": "2026-11-30T12:19:16+00:00",
     "timelessScore": 36,
-    "score": 43.5
+    "score": 43.4
   },
   {
     "id": "b2c15f3b2b9f6fa1b890",
@@ -2171,7 +2343,7 @@
     "tags": [],
     "fetchedAt": "2026-11-30T12:13:31+00:00",
     "timelessScore": 36,
-    "score": 42.7
+    "score": 42.6
   },
   {
     "id": "bdee609a36cf10e6a7d4",
@@ -2188,7 +2360,7 @@
     "tags": [],
     "fetchedAt": "2026-11-30T12:13:31+00:00",
     "timelessScore": 36,
-    "score": 42.7
+    "score": 42.6
   },
   {
     "id": "4ef1fa7cd05791656365",
@@ -2205,7 +2377,7 @@
     "tags": [],
     "fetchedAt": "2026-11-30T12:13:31+00:00",
     "timelessScore": 36,
-    "score": 42.6
+    "score": 42.5
   },
   {
     "id": "2950090732eedf643421",
@@ -2224,7 +2396,7 @@
     ],
     "fetchedAt": "2026-11-30T12:19:16+00:00",
     "timelessScore": 39,
-    "score": 42.5
+    "score": 42.4
   },
   {
     "id": "347b5668b0303b14d59f",
@@ -2241,7 +2413,7 @@
     "tags": [],
     "fetchedAt": "2026-11-30T12:13:31+00:00",
     "timelessScore": 36,
-    "score": 42.5
+    "score": 42.4
   },
   {
     "id": "a6ea7e0996812fc4286f",
@@ -2258,7 +2430,7 @@
     "tags": [],
     "fetchedAt": "2026-11-30T12:19:16+00:00",
     "timelessScore": 36,
-    "score": 42.4
+    "score": 42.3
   },
   {
     "id": "1c16a74f6bc72674b296",
@@ -2275,7 +2447,7 @@
     "tags": [],
     "fetchedAt": "2026-11-30T12:13:31+00:00",
     "timelessScore": 36,
-    "score": 42.2
+    "score": 42.1
   },
   {
     "id": "e82667920f5ed02b238f",
@@ -2292,7 +2464,7 @@
     "tags": [],
     "fetchedAt": "2026-11-30T12:19:16+00:00",
     "timelessScore": 36,
-    "score": 41.8
+    "score": 41.7
   },
   {
     "id": "05502ae5938a9d5e2194",
@@ -2309,7 +2481,7 @@
     "tags": [],
     "fetchedAt": "2026-11-30T12:19:16+00:00",
     "timelessScore": 36,
-    "score": 41.6
+    "score": 41.5
   },
   {
     "id": "a0b6ed4331c727eef9d3",
@@ -2326,7 +2498,7 @@
     "tags": [],
     "fetchedAt": "2026-11-30T12:13:31+00:00",
     "timelessScore": 36,
-    "score": 41.3
+    "score": 41.2
   },
   {
     "id": "ec1dae1d3407b62bf780",
@@ -2343,7 +2515,7 @@
     "tags": [],
     "fetchedAt": "2026-11-30T12:13:31+00:00",
     "timelessScore": 36,
-    "score": 40.8
+    "score": 40.7
   },
   {
     "id": "04d5bb7dd8aebf7c45b2",
@@ -2360,7 +2532,7 @@
     "tags": [],
     "fetchedAt": "2026-11-30T12:19:16+00:00",
     "timelessScore": 36,
-    "score": 40.7
+    "score": 40.6
   },
   {
     "id": "1ca45e8a9ba05861f7e1",
@@ -2377,7 +2549,7 @@
     "tags": [],
     "fetchedAt": "2026-11-30T12:13:31+00:00",
     "timelessScore": 36,
-    "score": 40.5
+    "score": 40.4
   },
   {
     "id": "4bd90b22eede110ead16",
@@ -2394,7 +2566,7 @@
     "tags": [],
     "fetchedAt": "2026-11-30T12:13:31+00:00",
     "timelessScore": 51,
-    "score": 40.5
+    "score": 40.4
   },
   {
     "id": "5c1052a6b247c228ad9b",
@@ -2411,7 +2583,7 @@
     "tags": [],
     "fetchedAt": "2026-11-30T12:19:16+00:00",
     "timelessScore": 36,
-    "score": 40.3
+    "score": 40.2
   },
   {
     "id": "34111744bc3bd638af64",
@@ -2430,7 +2602,7 @@
     ],
     "fetchedAt": "2026-11-30T12:13:31+00:00",
     "timelessScore": 39,
-    "score": 40.2
+    "score": 40.1
   },
   {
     "id": "fec51d95d54dbb564f12",
@@ -2447,7 +2619,7 @@
     "tags": [],
     "fetchedAt": "2026-11-30T12:13:31+00:00",
     "timelessScore": 36,
-    "score": 40.1
+    "score": 40.0
   },
   {
     "id": "091ea8c73ea1a938b8d9",
@@ -2464,7 +2636,7 @@
     "tags": [],
     "fetchedAt": "2026-11-30T12:13:31+00:00",
     "timelessScore": 36,
-    "score": 39.8
+    "score": 39.7
   },
   {
     "id": "7c9049db66f33525f5c0",
@@ -2481,7 +2653,7 @@
     "tags": [],
     "fetchedAt": "2026-11-30T12:13:31+00:00",
     "timelessScore": 40,
-    "score": 39.5
+    "score": 39.4
   },
   {
     "id": "2ff060705e3cab5270dc",
@@ -2498,7 +2670,7 @@
     "tags": [],
     "fetchedAt": "2026-11-30T12:13:31+00:00",
     "timelessScore": 55,
-    "score": 39.4
+    "score": 39.3
   },
   {
     "id": "67f6d4ba3f58a3a5572e",
@@ -2517,7 +2689,7 @@
     ],
     "fetchedAt": "2026-11-30T12:19:16+00:00",
     "timelessScore": 39,
-    "score": 38.8
+    "score": 38.7
   },
   {
     "id": "96f16e42a89ce039fbac",
@@ -2534,7 +2706,7 @@
     "tags": [],
     "fetchedAt": "2026-11-30T12:13:31+00:00",
     "timelessScore": 36,
-    "score": 38.5
+    "score": 38.4
   },
   {
     "id": "2a036d6a25178c63a484",
@@ -2551,7 +2723,7 @@
     "tags": [],
     "fetchedAt": "2026-11-30T12:19:16+00:00",
     "timelessScore": 36,
-    "score": 37.8
+    "score": 37.7
   },
   {
     "id": "6f15f8e19411602adaf9",
@@ -2568,7 +2740,7 @@
     "tags": [],
     "fetchedAt": "2026-11-30T12:13:31+00:00",
     "timelessScore": 36,
-    "score": 37.6
+    "score": 37.5
   },
   {
     "id": "1e95bee9c26709cbd166",
@@ -2585,7 +2757,7 @@
     "tags": [],
     "fetchedAt": "2026-11-30T12:13:31+00:00",
     "timelessScore": 36,
-    "score": 37.3
+    "score": 37.2
   },
   {
     "id": "4001d5387e3591e299c0",
@@ -2602,7 +2774,7 @@
     "tags": [],
     "fetchedAt": "2026-11-30T12:13:31+00:00",
     "timelessScore": 36,
-    "score": 37.1
+    "score": 37.0
   },
   {
     "id": "670c4569602d1f235fc0",
@@ -2619,7 +2791,7 @@
     "tags": [],
     "fetchedAt": "2026-11-30T12:13:31+00:00",
     "timelessScore": 36,
-    "score": 36.4
+    "score": 36.3
   },
   {
     "id": "1235f4332fe727aa2c7f",
@@ -2636,7 +2808,7 @@
     "tags": [],
     "fetchedAt": "2026-11-30T12:13:31+00:00",
     "timelessScore": 40,
-    "score": 36.1
+    "score": 36.0
   },
   {
     "id": "31775d7bc5032529ae2d",
@@ -2655,7 +2827,7 @@
     ],
     "fetchedAt": "2026-11-30T12:13:31+00:00",
     "timelessScore": 39,
-    "score": 36.1
+    "score": 36.0
   },
   {
     "id": "bc65587780a40f677f2a",
@@ -2672,7 +2844,7 @@
     "tags": [],
     "fetchedAt": "2026-11-30T12:13:31+00:00",
     "timelessScore": 36,
-    "score": 35.9
+    "score": 35.8
   },
   {
     "id": "da7abfbf8ae40865a04c",
@@ -2689,7 +2861,7 @@
     "tags": [],
     "fetchedAt": "2026-11-30T12:13:31+00:00",
     "timelessScore": 36,
-    "score": 35.8
+    "score": 35.7
   },
   {
     "id": "2c6dc04ca9064c8cec0f",
@@ -2706,7 +2878,7 @@
     "tags": [],
     "fetchedAt": "2026-11-30T12:13:31+00:00",
     "timelessScore": 36,
-    "score": 35.5
+    "score": 35.4
   },
   {
     "id": "9b152c447df896864863",
@@ -2723,7 +2895,7 @@
     "tags": [],
     "fetchedAt": "2026-11-30T12:13:31+00:00",
     "timelessScore": 36,
-    "score": 35.2
+    "score": 35.1
   },
   {
     "id": "d01eba4a302808d5277d",
@@ -2740,7 +2912,7 @@
     "tags": [],
     "fetchedAt": "2026-11-30T12:13:31+00:00",
     "timelessScore": 36,
-    "score": 34.9
+    "score": 34.8
   },
   {
     "id": "7250653d28bdeaa4fd60",
@@ -2757,7 +2929,7 @@
     "tags": [],
     "fetchedAt": "2026-11-30T12:13:31+00:00",
     "timelessScore": 40,
-    "score": 34.8
+    "score": 34.7
   },
   {
     "id": "eeca338e921ad5ead220",
@@ -2774,7 +2946,7 @@
     "tags": [],
     "fetchedAt": "2026-11-30T12:13:31+00:00",
     "timelessScore": 40,
-    "score": 34.6
+    "score": 34.5
   },
   {
     "id": "45902f284acb241763dd",
@@ -2793,7 +2965,7 @@
     ],
     "fetchedAt": "2026-11-30T12:13:31+00:00",
     "timelessScore": 39,
-    "score": 34.0
+    "score": 33.9
   },
   {
     "id": "17dceae0d030b226017a",
@@ -2812,7 +2984,7 @@
     ],
     "fetchedAt": "2026-11-30T12:13:31+00:00",
     "timelessScore": 39,
-    "score": 33.9
+    "score": 33.8
   },
   {
     "id": "76a8f87780662282c2a6",
@@ -2829,7 +3001,7 @@
     "tags": [],
     "fetchedAt": "2026-11-30T12:13:31+00:00",
     "timelessScore": 40,
-    "score": 33.9
+    "score": 33.8
   },
   {
     "id": "8da170712b075597f873",
@@ -2848,7 +3020,7 @@
     ],
     "fetchedAt": "2026-11-30T12:13:31+00:00",
     "timelessScore": 39,
-    "score": 33.8
+    "score": 33.7
   },
   {
     "id": "76f20ea57904b85509ff",
@@ -2865,7 +3037,7 @@
     "tags": [],
     "fetchedAt": "2026-11-30T12:13:31+00:00",
     "timelessScore": 40,
-    "score": 33.7
+    "score": 33.6
   },
   {
     "id": "810b52fa9eb8fed72c7d",
@@ -2882,7 +3054,7 @@
     "tags": [],
     "fetchedAt": "2026-11-30T12:13:31+00:00",
     "timelessScore": 36,
-    "score": 32.9
+    "score": 32.8
   },
   {
     "id": "c52687d7815a3d842814",
@@ -2899,7 +3071,7 @@
     "tags": [],
     "fetchedAt": "2026-11-30T12:13:31+00:00",
     "timelessScore": 36,
-    "score": 32.6
+    "score": 32.5
   },
   {
     "id": "68f0b7934eb052bd2118",
@@ -2916,7 +3088,7 @@
     "tags": [],
     "fetchedAt": "2026-11-30T12:13:31+00:00",
     "timelessScore": 36,
-    "score": 32.4
+    "score": 32.3
   },
   {
     "id": "aabcfef554a1a1acf8f2",
@@ -2933,7 +3105,7 @@
     "tags": [],
     "fetchedAt": "2026-11-30T12:13:31+00:00",
     "timelessScore": 36,
-    "score": 32.3
+    "score": 32.2
   },
   {
     "id": "86509861fb3b8b039f04",
@@ -2950,7 +3122,7 @@
     "tags": [],
     "fetchedAt": "2026-11-30T12:13:31+00:00",
     "timelessScore": 36,
-    "score": 32.2
+    "score": 32.1
   },
   {
     "id": "3dd74db8feff41452186",
@@ -2967,7 +3139,7 @@
     "tags": [],
     "fetchedAt": "2026-11-30T12:13:31+00:00",
     "timelessScore": 36,
-    "score": 32.1
+    "score": 32.0
   },
   {
     "id": "e9f89571e8825880a59e",
@@ -2986,7 +3158,7 @@
     ],
     "fetchedAt": "2026-11-30T12:13:31+00:00",
     "timelessScore": 39,
-    "score": 31.2
+    "score": 31.1
   },
   {
     "id": "62f30cfd6f36dc96172a",
@@ -3003,7 +3175,7 @@
     "tags": [],
     "fetchedAt": "2026-11-30T12:13:31+00:00",
     "timelessScore": 36,
-    "score": 30.5
+    "score": 30.4
   },
   {
     "id": "39ec720fc016d6492d61",
@@ -3020,7 +3192,7 @@
     "tags": [],
     "fetchedAt": "2026-11-30T12:13:31+00:00",
     "timelessScore": 36,
-    "score": 29.8
+    "score": 29.7
   },
   {
     "id": "b9412f7f21fbeeb16874",
@@ -3037,7 +3209,7 @@
     "tags": [],
     "fetchedAt": "2026-11-30T12:13:31+00:00",
     "timelessScore": 36,
-    "score": 29.8
+    "score": 29.7
   },
   {
     "id": "737867704797d125400e",
@@ -3054,7 +3226,7 @@
     "tags": [],
     "fetchedAt": "2026-11-30T12:13:31+00:00",
     "timelessScore": 36,
-    "score": 29.6
+    "score": 29.5
   },
   {
     "id": "23cdf37211f4968ec28a",
@@ -3071,7 +3243,7 @@
     "tags": [],
     "fetchedAt": "2026-11-30T12:13:31+00:00",
     "timelessScore": 36,
-    "score": 29.2
+    "score": 29.1
   },
   {
     "id": "96061a2853a49cfe31a2",
@@ -3088,7 +3260,7 @@
     "tags": [],
     "fetchedAt": "2026-11-30T12:13:31+00:00",
     "timelessScore": 40,
-    "score": 28.5
+    "score": 28.4
   },
   {
     "id": "e48b47dff1284a030ad5",
@@ -3105,7 +3277,7 @@
     "tags": [],
     "fetchedAt": "2026-11-30T12:13:31+00:00",
     "timelessScore": 40,
-    "score": 27.9
+    "score": 27.8
   },
   {
     "id": "e8a9fc5ff3bf34bbf1ed",
@@ -3122,7 +3294,7 @@
     "tags": [],
     "fetchedAt": "2026-11-30T12:13:31+00:00",
     "timelessScore": 40,
-    "score": 27.6
+    "score": 27.5
   },
   {
     "id": "4b5942c9e4a3eb4299e3",
@@ -3139,7 +3311,7 @@
     "tags": [],
     "fetchedAt": "2026-11-30T12:13:31+00:00",
     "timelessScore": 36,
-    "score": 26.8
+    "score": 26.7
   },
   {
     "id": "51b5009d5a5638d7f98c",
@@ -3156,7 +3328,7 @@
     "tags": [],
     "fetchedAt": "2026-11-30T12:13:31+00:00",
     "timelessScore": 40,
-    "score": 25.4
+    "score": 25.3
   },
   {
     "id": "465e10cd64bbd3aacb39",
@@ -3173,7 +3345,7 @@
     "tags": [],
     "fetchedAt": "2026-11-30T12:13:31+00:00",
     "timelessScore": 40,
-    "score": 25.3
+    "score": 25.2
   },
   {
     "id": "37c6d6620069bd960b0f",
@@ -3190,7 +3362,7 @@
     "tags": [],
     "fetchedAt": "2026-11-30T12:13:31+00:00",
     "timelessScore": 40,
-    "score": 25.2
+    "score": 25.1
   },
   {
     "id": "d594e6e8cd03731b3771",
@@ -3207,7 +3379,7 @@
     "tags": [],
     "fetchedAt": "2026-11-30T12:13:31+00:00",
     "timelessScore": 40,
-    "score": 25.1
+    "score": 25.0
   },
   {
     "id": "44f2a9a35c0a719e6ce5",
@@ -3224,7 +3396,7 @@
     "tags": [],
     "fetchedAt": "2026-11-30T12:13:31+00:00",
     "timelessScore": 40,
-    "score": 25.0
+    "score": 24.9
   },
   {
     "id": "fc0de4396ae214c97ed6",
@@ -3241,7 +3413,7 @@
     "tags": [],
     "fetchedAt": "2026-11-30T12:13:31+00:00",
     "timelessScore": 40,
-    "score": 24.9
+    "score": 24.8
   },
   {
     "id": "2f278361f51224c8fb62",
@@ -3258,7 +3430,7 @@
     "tags": [],
     "fetchedAt": "2026-11-30T12:13:31+00:00",
     "timelessScore": 40,
-    "score": 24.8
+    "score": 24.7
   },
   {
     "id": "70300172cbe13c76f7a7",
@@ -3275,7 +3447,7 @@
     "tags": [],
     "fetchedAt": "2026-11-30T12:13:31+00:00",
     "timelessScore": 40,
-    "score": 24.7
+    "score": 24.6
   },
   {
     "id": "d2cd5e15a1dda66dd565",
@@ -3292,7 +3464,7 @@
     "tags": [],
     "fetchedAt": "2026-11-30T12:13:31+00:00",
     "timelessScore": 40,
-    "score": 24.6
+    "score": 24.5
   },
   {
     "id": "ea28b2e176dec7351b4b",
@@ -3309,7 +3481,7 @@
     "tags": [],
     "fetchedAt": "2026-11-30T12:13:31+00:00",
     "timelessScore": 40,
-    "score": 24.5
+    "score": 24.4
   },
   {
     "id": "44ee03ac3ea0900320b1",
@@ -3326,7 +3498,7 @@
     "tags": [],
     "fetchedAt": "2026-11-30T12:13:31+00:00",
     "timelessScore": 40,
-    "score": 24.3
+    "score": 24.2
   },
   {
     "id": "ddaa47e92f545a8af021",
@@ -3343,7 +3515,7 @@
     "tags": [],
     "fetchedAt": "2026-11-30T12:13:31+00:00",
     "timelessScore": 36,
-    "score": 24.3
+    "score": 24.2
   },
   {
     "id": "5ddf7a413fe973d39bfc",
@@ -3360,7 +3532,7 @@
     "tags": [],
     "fetchedAt": "2026-11-30T12:13:31+00:00",
     "timelessScore": 40,
-    "score": 24.2
+    "score": 24.1
   },
   {
     "id": "bf8cde26d7fc5c2c4c6f",
@@ -3377,7 +3549,7 @@
     "tags": [],
     "fetchedAt": "2026-11-30T12:13:31+00:00",
     "timelessScore": 40,
-    "score": 24.1
+    "score": 24.0
   },
   {
     "id": "2bd9331074e786cb4a61",
@@ -3394,7 +3566,7 @@
     "tags": [],
     "fetchedAt": "2026-11-30T12:13:31+00:00",
     "timelessScore": 40,
-    "score": 24.0
+    "score": 23.9
   },
   {
     "id": "01032375bd0af0762b70",
@@ -3411,7 +3583,7 @@
     "tags": [],
     "fetchedAt": "2026-11-30T12:13:31+00:00",
     "timelessScore": 40,
-    "score": 23.9
+    "score": 23.8
   },
   {
     "id": "cdb0bb8807cf61399a4e",
@@ -3428,7 +3600,7 @@
     "tags": [],
     "fetchedAt": "2026-11-30T12:13:31+00:00",
     "timelessScore": 40,
-    "score": 23.8
+    "score": 23.7
   },
   {
     "id": "60d080b2ee0a92eee757",
@@ -3445,7 +3617,7 @@
     "tags": [],
     "fetchedAt": "2026-11-30T12:13:31+00:00",
     "timelessScore": 40,
-    "score": 23.7
+    "score": 23.6
   },
   {
     "id": "5a7e121f2be004e326a2",
@@ -3462,7 +3634,7 @@
     "tags": [],
     "fetchedAt": "2026-11-30T12:13:31+00:00",
     "timelessScore": 40,
-    "score": 23.6
+    "score": 23.5
   },
   {
     "id": "12d01c4687b2073c2bb2",
@@ -3481,7 +3653,7 @@
     ],
     "fetchedAt": "2026-11-30T12:13:31+00:00",
     "timelessScore": 9,
-    "score": 23.5
+    "score": 23.4
   },
   {
     "id": "589cf2610b805602f035",
@@ -3498,7 +3670,7 @@
     "tags": [],
     "fetchedAt": "2026-11-30T12:13:31+00:00",
     "timelessScore": 40,
-    "score": 23.5
+    "score": 23.4
   },
   {
     "id": "4b5c5325ed30a59ae1b1",
@@ -3515,7 +3687,7 @@
     "tags": [],
     "fetchedAt": "2026-11-30T12:13:31+00:00",
     "timelessScore": 40,
-    "score": 23.4
+    "score": 23.3
   },
   {
     "id": "6b47b9dc4d3fcaba1d81",
@@ -3532,7 +3704,7 @@
     "tags": [],
     "fetchedAt": "2026-11-30T12:13:31+00:00",
     "timelessScore": 40,
-    "score": 23.3
+    "score": 23.2
   },
   {
     "id": "ba4df73498c061443a9c",
@@ -3549,7 +3721,7 @@
     "tags": [],
     "fetchedAt": "2026-11-30T12:13:31+00:00",
     "timelessScore": 40,
-    "score": 23.2
+    "score": 23.1
   },
   {
     "id": "6bac69877fb418e6b4d4",
@@ -3566,7 +3738,7 @@
     "tags": [],
     "fetchedAt": "2026-11-30T12:13:31+00:00",
     "timelessScore": 40,
-    "score": 23.1
+    "score": 23.0
   },
   {
     "id": "8f69046b20d540eb6314",
@@ -3583,7 +3755,7 @@
     "tags": [],
     "fetchedAt": "2026-11-30T12:13:31+00:00",
     "timelessScore": 36,
-    "score": 23.0
+    "score": 22.9
   },
   {
     "id": "d603971c74bccce9b08c",
@@ -3600,7 +3772,7 @@
     "tags": [],
     "fetchedAt": "2026-11-30T12:13:31+00:00",
     "timelessScore": 40,
-    "score": 23.0
+    "score": 22.9
   },
   {
     "id": "8795c725dcc40f8323e8",
@@ -3617,7 +3789,7 @@
     "tags": [],
     "fetchedAt": "2026-11-30T12:13:31+00:00",
     "timelessScore": 40,
-    "score": 22.9
+    "score": 22.8
   },
   {
     "id": "69a50488511148a258f3",
@@ -3634,7 +3806,7 @@
     "tags": [],
     "fetchedAt": "2026-11-30T12:13:31+00:00",
     "timelessScore": 40,
-    "score": 22.8
+    "score": 22.7
   },
   {
     "id": "cef9ff40519ebab38a25",
@@ -3653,7 +3825,7 @@
     ],
     "fetchedAt": "2026-11-30T12:13:31+00:00",
     "timelessScore": 39,
-    "score": 22.8
+    "score": 22.7
   },
   {
     "id": "05874a5b49e9d4b332ee",
@@ -3670,7 +3842,7 @@
     "tags": [],
     "fetchedAt": "2026-11-30T12:13:31+00:00",
     "timelessScore": 40,
-    "score": 22.7
+    "score": 22.6
   },
   {
     "id": "95c815794bc6059051cc",
@@ -3687,7 +3859,7 @@
     "tags": [],
     "fetchedAt": "2026-11-30T12:13:31+00:00",
     "timelessScore": 40,
-    "score": 22.6
+    "score": 22.5
   },
   {
     "id": "948c7fe9672ef3dcceda",
@@ -3704,7 +3876,7 @@
     "tags": [],
     "fetchedAt": "2026-11-30T12:13:31+00:00",
     "timelessScore": 40,
-    "score": 22.5
+    "score": 22.4
   },
   {
     "id": "6a74e911f566fa91bb83",
@@ -3721,7 +3893,7 @@
     "tags": [],
     "fetchedAt": "2026-11-30T12:13:31+00:00",
     "timelessScore": 40,
-    "score": 22.4
+    "score": 22.3
   },
   {
     "id": "eafe454bb2e42ed8449d",
@@ -3738,7 +3910,7 @@
     "tags": [],
     "fetchedAt": "2026-11-30T12:13:31+00:00",
     "timelessScore": 36,
-    "score": 22.4
+    "score": 22.3
   },
   {
     "id": "6f5e7e2a61bf1329b11d",
@@ -3755,7 +3927,7 @@
     "tags": [],
     "fetchedAt": "2026-11-30T12:13:31+00:00",
     "timelessScore": 40,
-    "score": 22.3
+    "score": 22.2
   },
   {
     "id": "d55372f2afb32ab0adb0",
@@ -3772,7 +3944,7 @@
     "tags": [],
     "fetchedAt": "2026-11-30T12:13:31+00:00",
     "timelessScore": 36,
-    "score": 22.3
+    "score": 22.2
   },
   {
     "id": "6e225fe77f6ac93ae1e0",
@@ -3789,7 +3961,7 @@
     "tags": [],
     "fetchedAt": "2026-11-30T12:13:31+00:00",
     "timelessScore": 40,
-    "score": 22.2
+    "score": 22.1
   },
   {
     "id": "37d0bcb6f17c556809bb",
@@ -3806,7 +3978,7 @@
     "tags": [],
     "fetchedAt": "2026-11-30T12:13:31+00:00",
     "timelessScore": 40,
-    "score": 22.1
+    "score": 22.0
   },
   {
     "id": "1e995a221fd1d87f4c74",
@@ -3823,7 +3995,7 @@
     "tags": [],
     "fetchedAt": "2026-11-30T12:13:31+00:00",
     "timelessScore": 40,
-    "score": 22.0
+    "score": 21.9
   },
   {
     "id": "1feae840f284066f80c1",
@@ -3840,7 +4012,7 @@
     "tags": [],
     "fetchedAt": "2026-11-30T12:13:31+00:00",
     "timelessScore": 40,
-    "score": 21.9
+    "score": 21.8
   },
   {
     "id": "79fef4a25275ea06f1cd",
@@ -3857,7 +4029,7 @@
     "tags": [],
     "fetchedAt": "2026-11-30T12:13:31+00:00",
     "timelessScore": 40,
-    "score": 21.8
+    "score": 21.7
   },
   {
     "id": "1f18d6b68cfa8e62b748",
@@ -3874,7 +4046,7 @@
     "tags": [],
     "fetchedAt": "2026-11-30T12:19:16+00:00",
     "timelessScore": 36,
-    "score": 21.7
+    "score": 21.6
   },
   {
     "id": "62c1dfcff67a48fe2b7e",
@@ -3891,7 +4063,7 @@
     "tags": [],
     "fetchedAt": "2026-11-30T12:13:31+00:00",
     "timelessScore": 40,
-    "score": 21.7
+    "score": 21.6
   },
   {
     "id": "5b6d0f3990ecc2242d30",
@@ -3908,7 +4080,24 @@
     "tags": [],
     "fetchedAt": "2026-11-30T12:13:31+00:00",
     "timelessScore": 40,
-    "score": 21.6
+    "score": 21.5
+  },
+  {
+    "id": "7e42ef3dc4856d48eb35",
+    "title": "Wednesday assorted links",
+    "url": "https://marginalrevolution.com/marginalrevolution/2026/12/wednesday-assorted-links-582.html",
+    "authorId": "tyler-cowen",
+    "author": "Tyler Cowen",
+    "sourceId": "tyler-cowen",
+    "source": "Personal site",
+    "type": "Article",
+    "published": "2026-12-02",
+    "excerpt": "",
+    "category": "economics",
+    "tags": [],
+    "fetchedAt": "2026-12-03T15:07:53+00:00",
+    "timelessScore": 6,
+    "score": 20.9
   },
   {
     "id": "62a2980a5ce82147b493",
@@ -3925,7 +4114,7 @@
     "tags": [],
     "fetchedAt": "2026-12-02T10:58:26+00:00",
     "timelessScore": 6,
-    "score": 20.9
+    "score": 20.8
   },
   {
     "id": "71bf6c177dbabef9ba27",
@@ -3942,7 +4131,7 @@
     "tags": [],
     "fetchedAt": "2026-12-01T08:35:27+00:00",
     "timelessScore": 6,
-    "score": 20.8
+    "score": 20.7
   },
   {
     "id": "b2553ec645a41ce6ea24",
@@ -3959,7 +4148,7 @@
     "tags": [],
     "fetchedAt": "2026-11-30T12:13:31+00:00",
     "timelessScore": 6,
-    "score": 20.7
+    "score": 20.6
   },
   {
     "id": "895ed528b4e9d9527a96",
@@ -3976,7 +4165,7 @@
     "tags": [],
     "fetchedAt": "2026-11-30T12:13:31+00:00",
     "timelessScore": 6,
-    "score": 20.6
+    "score": 20.5
   },
   {
     "id": "79207398062de82e3774",
@@ -3993,7 +4182,7 @@
     "tags": [],
     "fetchedAt": "2026-11-30T12:13:31+00:00",
     "timelessScore": 6,
-    "score": 20.5
+    "score": 20.4
   },
   {
     "id": "826c2d2a2f7c52eebb9c",
@@ -4012,7 +4201,7 @@
     ],
     "fetchedAt": "2026-11-30T12:13:31+00:00",
     "timelessScore": 39,
-    "score": 20.3
+    "score": 20.2
   },
   {
     "id": "8f2e7ce9fe7463c86ad2",
@@ -4029,7 +4218,7 @@
     "tags": [],
     "fetchedAt": "2026-11-30T12:13:31+00:00",
     "timelessScore": 36,
-    "score": 20.1
+    "score": 20.0
   },
   {
     "id": "80659335d62ec4924c1a",
@@ -4046,7 +4235,7 @@
     "tags": [],
     "fetchedAt": "2026-11-30T12:13:31+00:00",
     "timelessScore": 40,
-    "score": 19.7
+    "score": 19.6
   },
   {
     "id": "ab76e494f469a680010f",
@@ -4063,7 +4252,7 @@
     "tags": [],
     "fetchedAt": "2026-11-30T12:13:31+00:00",
     "timelessScore": 36,
-    "score": 18.2
+    "score": 18.1
   },
   {
     "id": "52abef774bbbcdee760c",
@@ -4080,7 +4269,7 @@
     "tags": [],
     "fetchedAt": "2026-11-30T12:13:31+00:00",
     "timelessScore": 40,
-    "score": 17.6
+    "score": 17.5
   },
   {
     "id": "90fe0bdbdeb9e9f0756f",
@@ -4097,7 +4286,7 @@
     "tags": [],
     "fetchedAt": "2026-11-30T12:13:31+00:00",
     "timelessScore": 36,
-    "score": 17.3
+    "score": 17.2
   },
   {
     "id": "8f8839d6e688fa664691",
@@ -4114,7 +4303,7 @@
     "tags": [],
     "fetchedAt": "2026-11-30T12:13:31+00:00",
     "timelessScore": 6,
-    "score": 15.2
+    "score": 15.1
   },
   {
     "id": "f29a804a61ab0978d847",
@@ -4131,7 +4320,7 @@
     "tags": [],
     "fetchedAt": "2026-11-30T12:13:31+00:00",
     "timelessScore": 36,
-    "score": 14.6
+    "score": 14.5
   },
   {
     "id": "608b92133a1fa6932d64",
@@ -4148,7 +4337,7 @@
     "tags": [],
     "fetchedAt": "2026-11-30T12:13:31+00:00",
     "timelessScore": 40,
-    "score": 14.1
+    "score": 14.0
   },
   {
     "id": "244d24900afc027485ff",
@@ -4165,7 +4354,7 @@
     "tags": [],
     "fetchedAt": "2026-11-30T12:13:31+00:00",
     "timelessScore": 6,
-    "score": 13.8
+    "score": 13.7
   },
   {
     "id": "30e1c9474e706785c246",
@@ -4184,7 +4373,7 @@
     ],
     "fetchedAt": "2026-11-30T12:13:31+00:00",
     "timelessScore": 43,
-    "score": 13.6
+    "score": 13.5
   },
   {
     "id": "8affd33465acff28aef0",
@@ -4201,7 +4390,7 @@
     "tags": [],
     "fetchedAt": "2026-11-30T12:13:31+00:00",
     "timelessScore": 36,
-    "score": 12.1
+    "score": 12.0
   },
   {
     "id": "2125d2eb582463c1f073",
@@ -4218,7 +4407,7 @@
     "tags": [],
     "fetchedAt": "2026-11-30T12:13:31+00:00",
     "timelessScore": 36,
-    "score": 11.7
+    "score": 11.6
   },
   {
     "id": "9735501bb2cc019c9f54",
@@ -4237,7 +4426,7 @@
     ],
     "fetchedAt": "2026-11-30T12:13:31+00:00",
     "timelessScore": 39,
-    "score": 11.7
+    "score": 11.6
   },
   {
     "id": "5561504549ac5a9b91ce",
@@ -4254,7 +4443,7 @@
     "tags": [],
     "fetchedAt": "2026-11-30T12:17:32+00:00",
     "timelessScore": 36,
-    "score": 11.1
+    "score": 11.0
   },
   {
     "id": "c8c08291058fe004c2d6",
@@ -4271,7 +4460,7 @@
     "tags": [],
     "fetchedAt": "2026-11-30T12:13:31+00:00",
     "timelessScore": 36,
-    "score": 9.2
+    "score": 9.1
   },
   {
     "id": "c2917bc0c8db4fe41f26",
@@ -4288,7 +4477,7 @@
     "tags": [],
     "fetchedAt": "2026-11-30T12:13:31+00:00",
     "timelessScore": 36,
-    "score": 8.6
+    "score": 8.5
   },
   {
     "id": "a6fdffb7530d767f9926",
@@ -4305,7 +4494,7 @@
     "tags": [],
     "fetchedAt": "2026-11-30T12:13:31+00:00",
     "timelessScore": 36,
-    "score": 8.2
+    "score": 8.1
   },
   {
     "id": "21b8d25c56793811432f",
@@ -4322,7 +4511,7 @@
     "tags": [],
     "fetchedAt": "2026-11-30T12:13:31+00:00",
     "timelessScore": 36,
-    "score": 7.5
+    "score": 7.4
   },
   {
     "id": "b30326d6c74ac3309e1d",
@@ -4339,7 +4528,7 @@
     "tags": [],
     "fetchedAt": "2026-11-30T12:13:31+00:00",
     "timelessScore": 36,
-    "score": 6.1
+    "score": 6.0
   },
   {
     "id": "f9f706e59f29dd548b1e",
@@ -4358,7 +4547,7 @@
     ],
     "fetchedAt": "2026-11-30T12:13:31+00:00",
     "timelessScore": 43,
-    "score": 3.4
+    "score": 3.3
   },
   {
     "id": "3589442d1fb6e5b669d7",
@@ -4375,7 +4564,7 @@
     "tags": [],
     "fetchedAt": "2026-11-30T12:13:31+00:00",
     "timelessScore": 40,
-    "score": 2.2
+    "score": 2.1
   },
   {
     "id": "27f21133fae69554717c",
@@ -4392,7 +4581,7 @@
     "tags": [],
     "fetchedAt": "2026-11-30T12:13:31+00:00",
     "timelessScore": 51,
-    "score": 0.3
+    "score": 0.2
   },
   {
     "id": "001c923ae8027edfbd63",
