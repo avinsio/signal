@@ -8,9 +8,9 @@
   },
   "martin-fowler": {
     "state": "ok",
-    "items": 13,
-    "etag": "\"26bdb-660b9a264df80\"",
-    "modified": "Fri, 20 Nov 2026 18:44:30 GMT",
+    "items": 14,
+    "etag": "\"29e4c-661e4b4155a80\"",
+    "modified": "Sat, 05 Dec 2026 15:32:42 GMT",
     "config": "9db803ce9a890c48"
   },
   "julia-evans": {
@@ -23,8 +23,8 @@
   "dan-luu": {
     "state": "ok",
     "items": 80,
-    "etag": "W/\"6afab2ce-659bd7\"",
-    "modified": "Mon, 16 Nov 2026 07:37:50 GMT",
+    "etag": "W/\"6b074959-659f7d\"",
+    "modified": "Wed, 25 Nov 2026 20:47:21 GMT",
     "config": "0983b4b6f90256d7"
   },
   "jessie-frazelle": {
@@ -72,7 +72,7 @@
   "sebastian-raschka": {
     "state": "ok",
     "items": 20,
-    "etag": "W/\"2c2689-jQleEbynWVTOZPtaxSizZIk7xCw\"",
+    "etag": "W/\"2c2774-wWfrFHq+KfT3aR2f7nGOUJT/mNY\"",
     "modified": null,
     "config": "8a04046b56162fd8"
   },
@@ -86,8 +86,8 @@
   "lilian-weng": {
     "state": "ok",
     "items": 52,
-    "etag": "W/\"6a55d3e4-13718\"",
-    "modified": "Tue, 14 Jul 2026 06:15:00 GMT",
+    "etag": "W/\"6a55d3e3-13718\"",
+    "modified": "Tue, 14 Jul 2026 06:14:59 GMT",
     "config": "6acf8514f6114046"
   },
   "andrew-ng": {
@@ -111,14 +111,14 @@
     "state": "ok",
     "items": 32,
     "etag": null,
-    "modified": "Sat, 05 Dec 2026 07:57:23 GMT",
+    "modified": "Sat, 05 Dec 2026 12:44:42 GMT",
     "config": "bc4cfbd2310eae30"
   },
   "seth-godin": {
     "state": "ok",
     "items": 10,
-    "etag": "W/\"807d5500059a3c89414ab2aeb45986c0\"",
-    "modified": "Fri, 04 Dec 2026 10:03:00 GMT",
+    "etag": "W/\"200cc0f530fef1af9048d75ac259f6dd\"",
+    "modified": "Sat, 05 Dec 2026 10:03:00 GMT",
     "config": "0cd7631b3ff1b339"
   },
   "morgan-housel": {
@@ -145,7 +145,7 @@
   "sam-altman": {
     "state": "ok",
     "items": 29,
-    "etag": "\"6cbb1175d749b5cf7e5d8b7e6495308c\"",
+    "etag": "\"dec7cb02db7294e16823b1e1f9a6423e\"",
     "modified": null,
     "config": "a42c7bcc37b35c65"
   },
@@ -159,8 +159,8 @@
   "shane-parrish": {
     "state": "ok",
     "items": 20,
-    "etag": "W/\"43392d38dc4117fa4e5ec7dac6309abe\"",
-    "modified": "Fri, 04 Dec 2026 16:26:44 GMT",
+    "etag": "W/\"daf709c07e088f15af6c361b2b54e970\"",
+    "modified": "Sat, 05 Dec 2026 15:36:59 GMT",
     "config": "508f35440ebada94"
   },
   "annie-duke": {
@@ -186,8 +186,8 @@
   "tyler-cowen": {
     "state": "ok",
     "items": 14,
-    "etag": "\"cbb4afa4e966a8516e8d7a1510f099a1\"",
-    "modified": "Sat, 05 Dec 2026 05:25:27 GMT",
+    "etag": "\"1f0fb6aca552a24d4ad6f713ceeebdde\"",
+    "modified": "Sat, 05 Dec 2026 16:43:51 GMT",
     "config": "3bf22a9cfdc472ce"
   },
   "ben-thompson": {
@@ -200,7 +200,7 @@
   "gergely-orosz": {
     "state": "ok",
     "items": 20,
-    "etag": "W/\"b1182-aqWW7zmTEiDNSjlS0ib+uLFmpQM\"",
+    "etag": "W/\"b1182-uDq/TiA5NzceZsAo2xSgbGDjdr4\"",
     "modified": null,
     "config": "85c054a47a28e49f"
   }
