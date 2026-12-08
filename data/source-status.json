@@ -72,7 +72,7 @@
   "sebastian-raschka": {
     "state": "ok",
     "items": 20,
-    "etag": "W/\"2c2774-KBk2N/tAcIiOENHe3JmueNL85G0\"",
+    "etag": "W/\"2c2774-rAUL1hsEQEDflIlRZbcasLnttYY\"",
     "modified": null,
     "config": "8a04046b56162fd8"
   },
@@ -111,14 +111,14 @@
     "state": "ok",
     "items": 32,
     "etag": null,
-    "modified": "Mon, 07 Dec 2026 13:25:09 GMT",
+    "modified": "Tue, 08 Dec 2026 14:09:03 GMT",
     "config": "bc4cfbd2310eae30"
   },
   "seth-godin": {
     "state": "ok",
     "items": 10,
-    "etag": "W/\"974fb3a52bd3323ab68fb423c9c3fd97\"",
-    "modified": "Mon, 07 Dec 2026 10:03:00 GMT",
+    "etag": "W/\"da970b0cd6694ae6da7f4c39205839c6\"",
+    "modified": "Tue, 08 Dec 2026 10:03:00 GMT",
     "config": "0cd7631b3ff1b339"
   },
   "morgan-housel": {
@@ -145,7 +145,7 @@
   "sam-altman": {
     "state": "ok",
     "items": 29,
-    "etag": "\"2a49d264070f3440986117c2e177ff77\"",
+    "etag": "\"ef0897a640bf990aea643992d0679bf9\"",
     "modified": null,
     "config": "a42c7bcc37b35c65"
   },
@@ -159,8 +159,8 @@
   "shane-parrish": {
     "state": "ok",
     "items": 20,
-    "etag": "W/\"daf709c07e088f15af6c361b2b54e970\"",
-    "modified": "Sat, 05 Dec 2026 15:36:59 GMT",
+    "etag": "W/\"e46c7cca1dbc7df090113592f8226cba\"",
+    "modified": "Tue, 08 Dec 2026 14:14:22 GMT",
     "config": "508f35440ebada94"
   },
   "annie-duke": {
@@ -186,21 +186,21 @@
   "tyler-cowen": {
     "state": "ok",
     "items": 13,
-    "etag": "\"c828374e4c0d0c0f55c6a9e753b32ce7\"",
-    "modified": "Mon, 07 Dec 2026 18:41:55 GMT",
+    "etag": "\"9b3af351ef20ff393b9f70b746741af6\"",
+    "modified": "Tue, 08 Dec 2026 17:04:29 GMT",
     "config": "3bf22a9cfdc472ce"
   },
   "ben-thompson": {
     "state": "ok",
     "items": 10,
-    "etag": "W/\"d5f300fb643f193f8f7d44cfa01b4c24\"",
-    "modified": "Mon, 07 Dec 2026 11:00:00 GMT",
+    "etag": "W/\"70b16a85a905b778aee3aa2e9b0a3d36\"",
+    "modified": "Tue, 08 Dec 2026 11:00:00 GMT",
     "config": "7eccd49ddd153239"
   },
   "gergely-orosz": {
     "state": "ok",
     "items": 20,
-    "etag": "W/\"af7f1-hTRQrIihbgmc1ojZSz5yGTzwK24\"",
+    "etag": "W/\"b2b5d-tOzOlC+qADzwzQv3QHitaDY/Y/o\"",
     "modified": null,
     "config": "85c054a47a28e49f"
   }
