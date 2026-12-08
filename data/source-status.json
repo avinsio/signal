@@ -3,7 +3,7 @@
     "state": "ok",
     "items": 15,
     "etag": null,
-    "modified": "Sun, 29 Nov 2026 23:58:09 GMT",
+    "modified": "Mon, 07 Dec 2026 21:46:56 GMT",
     "config": "bdcd0e705bc67fed"
   },
   "martin-fowler": {
@@ -72,7 +72,7 @@
   "sebastian-raschka": {
     "state": "ok",
     "items": 20,
-    "etag": "W/\"2c2774-wJpy5DPGBxFcqPUn2dUOyLFYL/U\"",
+    "etag": "W/\"2c2774-KBk2N/tAcIiOENHe3JmueNL85G0\"",
     "modified": null,
     "config": "8a04046b56162fd8"
   },
@@ -111,21 +111,21 @@
     "state": "ok",
     "items": 32,
     "etag": null,
-    "modified": "Mon, 07 Dec 2026 03:44:53 GMT",
+    "modified": "Mon, 07 Dec 2026 13:25:09 GMT",
     "config": "bc4cfbd2310eae30"
   },
   "seth-godin": {
     "state": "ok",
     "items": 10,
-    "etag": "W/\"0f505cf45af44950e56d4de1d0515920\"",
-    "modified": "Sun, 06 Dec 2026 10:03:00 GMT",
+    "etag": "W/\"974fb3a52bd3323ab68fb423c9c3fd97\"",
+    "modified": "Mon, 07 Dec 2026 10:03:00 GMT",
     "config": "0cd7631b3ff1b339"
   },
   "morgan-housel": {
     "state": "ok",
     "items": 60,
-    "etag": "W/\"6b0456ca-3b84e\"",
-    "modified": "Mon, 23 Nov 2026 15:07:54 GMT",
+    "etag": "W/\"6b0456c8-3b84e\"",
+    "modified": "Mon, 23 Nov 2026 15:07:52 GMT",
     "config": "fd87f8ec3f874d7c"
   },
   "paul-graham": {
@@ -145,7 +145,7 @@
   "sam-altman": {
     "state": "ok",
     "items": 29,
-    "etag": "\"14b6d9f3257df4eb83818c92b72b841e\"",
+    "etag": "\"2a49d264070f3440986117c2e177ff77\"",
     "modified": null,
     "config": "a42c7bcc37b35c65"
   },
@@ -185,22 +185,22 @@
   },
   "tyler-cowen": {
     "state": "ok",
-    "items": 14,
-    "etag": "\"df0744abb2b2e7438d35395f1e37ae06\"",
-    "modified": "Mon, 07 Dec 2026 06:11:37 GMT",
+    "items": 13,
+    "etag": "\"c828374e4c0d0c0f55c6a9e753b32ce7\"",
+    "modified": "Mon, 07 Dec 2026 18:41:55 GMT",
     "config": "3bf22a9cfdc472ce"
   },
   "ben-thompson": {
     "state": "ok",
     "items": 10,
-    "etag": "W/\"15f545534455aaf5affe5203259e8005\"",
-    "modified": "Mon, 07 Dec 2026 08:09:56 GMT",
+    "etag": "W/\"d5f300fb643f193f8f7d44cfa01b4c24\"",
+    "modified": "Mon, 07 Dec 2026 11:00:00 GMT",
     "config": "7eccd49ddd153239"
   },
   "gergely-orosz": {
     "state": "ok",
     "items": 20,
-    "etag": "W/\"b1182-MudXkBccY3TKMpa53bORq9pwoU0\"",
+    "etag": "W/\"af7f1-hTRQrIihbgmc1ojZSz5yGTzwK24\"",
     "modified": null,
     "config": "85c054a47a28e49f"
   }
