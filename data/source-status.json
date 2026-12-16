@@ -9,8 +9,8 @@
   "martin-fowler": {
     "state": "ok",
     "items": 14,
-    "etag": "\"2a49c-662acfd8c6f00\"",
-    "modified": "Tue, 15 Dec 2026 14:29:48 GMT",
+    "etag": "\"2a80d-662c572f4f740\"",
+    "modified": "Wed, 16 Dec 2026 19:40:37 GMT",
     "config": "9db803ce9a890c48"
   },
   "julia-evans": {
@@ -72,7 +72,7 @@
   "sebastian-raschka": {
     "state": "ok",
     "items": 20,
-    "etag": "W/\"2a669c-1sIaMC69ILQ2+wBjamtoI+S6FVg\"",
+    "etag": "W/\"2a669c-1e/FAbWiQY5CqRIzw5Xn9F+Zk+A\"",
     "modified": null,
     "config": "8a04046b56162fd8"
   },
@@ -86,8 +86,8 @@
   "lilian-weng": {
     "state": "ok",
     "items": 52,
-    "etag": "W/\"6a55d3e4-13718\"",
-    "modified": "Tue, 14 Jul 2026 06:15:00 GMT",
+    "etag": "W/\"6a55d3e3-13718\"",
+    "modified": "Tue, 14 Jul 2026 06:14:59 GMT",
     "config": "6acf8514f6114046"
   },
   "andrew-ng": {
@@ -111,21 +111,21 @@
     "state": "ok",
     "items": 32,
     "etag": null,
-    "modified": "Tue, 15 Dec 2026 16:08:45 GMT",
+    "modified": "Wed, 16 Dec 2026 16:19:43 GMT",
     "config": "bc4cfbd2310eae30"
   },
   "seth-godin": {
     "state": "ok",
     "items": 10,
-    "etag": "W/\"4c38b1a317897374b2f2dffb262f1289\"",
-    "modified": "Tue, 15 Dec 2026 10:03:00 GMT",
+    "etag": "W/\"06ab6272e3599f8e1f984bb0759039dc\"",
+    "modified": "Wed, 16 Dec 2026 10:03:00 GMT",
     "config": "0cd7631b3ff1b339"
   },
   "morgan-housel": {
     "state": "ok",
     "items": 60,
-    "etag": "W/\"6b217685-3b84e\"",
-    "modified": "Tue, 15 Dec 2026 17:19:01 GMT",
+    "etag": "W/\"6b22daf4-3b84e\"",
+    "modified": "Wed, 16 Dec 2026 18:39:48 GMT",
     "config": "fd87f8ec3f874d7c"
   },
   "paul-graham": {
@@ -145,7 +145,7 @@
   "sam-altman": {
     "state": "ok",
     "items": 29,
-    "etag": "\"21f65d7060cbdfc6b080df5fcba65a21\"",
+    "etag": "\"58ff1dd281b7475ecbf74daf715917fd\"",
     "modified": null,
     "config": "a42c7bcc37b35c65"
   },
@@ -186,21 +186,21 @@
   "tyler-cowen": {
     "state": "ok",
     "items": 14,
-    "etag": "\"22524dd79487d123a1a6b2f9ca4db4e1\"",
-    "modified": "Wed, 16 Dec 2026 08:13:55 GMT",
+    "etag": "\"91800065a8d4e77d8a0fb272de07f89f\"",
+    "modified": "Wed, 16 Dec 2026 19:58:32 GMT",
     "config": "3bf22a9cfdc472ce"
   },
   "ben-thompson": {
     "state": "ok",
     "items": 10,
-    "etag": "W/\"10d0b9dad5ca939ab8b66bf007e00661\"",
-    "modified": "Tue, 15 Dec 2026 11:00:00 GMT",
+    "etag": "W/\"e4132e67c86d5686c66a6ff796430a06\"",
+    "modified": "Wed, 16 Dec 2026 11:01:05 GMT",
     "config": "7eccd49ddd153239"
   },
   "gergely-orosz": {
     "state": "ok",
     "items": 20,
-    "etag": "W/\"b26f9-/s1hdRTTgvVQZk2o1vp9ZJlBBaw\"",
+    "etag": "W/\"b5f9f-iM8SZzH0hb2f1XIw7WjBI1dXA+4\"",
     "modified": null,
     "config": "85c054a47a28e49f"
   }
