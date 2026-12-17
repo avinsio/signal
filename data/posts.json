@@ -224,6 +224,25 @@
     "score": 54.2
   },
   {
+    "id": "0bf516877c72231c94ec",
+    "title": "An Interview With Amazon CEO Andy Jassy About AI Investment and Agentic Commerce",
+    "url": "https://stratechery.com/2026/an-interview-with-amazon-ceo-andy-jassy-about-ai-investment-and-agentic-commerce/",
+    "authorId": "ben-thompson",
+    "author": "Ben Thompson",
+    "sourceId": "ben-thompson",
+    "source": "Personal site",
+    "type": "Article",
+    "published": "2026-12-17",
+    "excerpt": "",
+    "category": "career",
+    "tags": [
+      "interview"
+    ],
+    "fetchedAt": "2026-12-17T13:19:38+00:00",
+    "timelessScore": 39,
+    "score": 54.0
+  },
+  {
     "id": "8968235e411dff2d9ee3",
     "title": "A web app for running live transcription through Cohere Transcribe 2",
     "url": "https://simonwillison.net/2026/Dec/7/transcribe-2/",
@@ -701,6 +720,40 @@
     "score": 51.2
   },
   {
+    "id": "542587641778497ef3e6",
+    "title": "That was then, this is now (Cuba fact of the day)",
+    "url": "https://marginalrevolution.com/marginalrevolution/2026/12/that-was-then-this-is-now-cuba-fact-of-the-day.html",
+    "authorId": "tyler-cowen",
+    "author": "Tyler Cowen",
+    "sourceId": "tyler-cowen",
+    "source": "Personal site",
+    "type": "Article",
+    "published": "2026-12-17",
+    "excerpt": "",
+    "category": "economics",
+    "tags": [],
+    "fetchedAt": "2026-12-17T13:19:38+00:00",
+    "timelessScore": 36,
+    "score": 51.0
+  },
+  {
+    "id": "6ea59b1471a5e22be52d",
+    "title": "Ugly fonts",
+    "url": "https://seths.blog/2026/12/ugly-fonts/",
+    "authorId": "seth-godin",
+    "author": "Seth Godin",
+    "sourceId": "seth-godin",
+    "source": "Personal site",
+    "type": "Article",
+    "published": "2026-12-17",
+    "excerpt": "",
+    "category": "business",
+    "tags": [],
+    "fetchedAt": "2026-12-17T13:19:38+00:00",
+    "timelessScore": 36,
+    "score": 51.0
+  },
+  {
     "id": "873b32eb1058df5e9edf",
     "title": "My excellent Conversation with Walter Isaacson",
     "url": "https://marginalrevolution.com/marginalrevolution/2026/12/my-excellent-conversation-with-walter-isaacson.html",
@@ -714,6 +767,23 @@
     "category": "economics",
     "tags": [],
     "fetchedAt": "2026-12-17T06:00:22+00:00",
+    "timelessScore": 36,
+    "score": 51.0
+  },
+  {
+    "id": "90bf21a0e1bd44709c5e",
+    "title": "Year In Review: The Knowledge Project",
+    "url": "https://fs.blog/knowledge-project-podcast/2026-year-in-review/",
+    "authorId": "shane-parrish",
+    "author": "Shane Parrish",
+    "sourceId": "shane-parrish",
+    "source": "Personal site",
+    "type": "Podcast",
+    "published": "2026-12-17",
+    "excerpt": "",
+    "category": "decision",
+    "tags": [],
+    "fetchedAt": "2026-12-17T13:19:38+00:00",
     "timelessScore": 36,
     "score": 51.0
   },
