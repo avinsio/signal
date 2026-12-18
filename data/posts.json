@@ -86,6 +86,23 @@
     "editorial": true
   },
   {
+    "id": "20d239a4217f6f731bfe",
+    "title": "The Limits of Regulating AI Safety Through Liability and Insurance: Lessons From Cybersecurity",
+    "url": "https://marginalrevolution.com/marginalrevolution/2026/12/the-limits-of-regulating-ai-safety-through-liability-and-insurance-lessons-from-cybersecurity.html",
+    "authorId": "tyler-cowen",
+    "author": "Tyler Cowen",
+    "sourceId": "tyler-cowen",
+    "source": "Personal site",
+    "type": "Article",
+    "published": "2026-12-18",
+    "excerpt": "",
+    "category": "economics",
+    "tags": [],
+    "fetchedAt": "2026-12-18T22:07:26+00:00",
+    "timelessScore": 51,
+    "score": 66.0
+  },
+  {
     "id": "c92020de59ad465bca54",
     "title": "You’re losing valuable time and money every day. Here’s how to stop.",
     "url": "https://www.annieduke.com/youre-losing-valuable-time-and-money-every-day-heres-how-to-stop/",
@@ -786,6 +803,23 @@
     "category": "business",
     "tags": [],
     "fetchedAt": "2026-12-18T12:55:47+00:00",
+    "timelessScore": 36,
+    "score": 51.0
+  },
+  {
+    "id": "851411666dbdf072b9f7",
+    "title": "2026.51: Widgets and Workbenches",
+    "url": "https://stratechery.com/2026/widgets-and-workbenches/",
+    "authorId": "ben-thompson",
+    "author": "Ben Thompson",
+    "sourceId": "ben-thompson",
+    "source": "Personal site",
+    "type": "Article",
+    "published": "2026-12-18",
+    "excerpt": "",
+    "category": "economics",
+    "tags": [],
+    "fetchedAt": "2026-12-18T22:07:26+00:00",
     "timelessScore": 36,
     "score": 51.0
   },
