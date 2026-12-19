@@ -58,8 +58,8 @@
   "jeremy-howard": {
     "state": "ok",
     "items": 4,
-    "etag": "W/\"6b23556a-32ee\"",
-    "modified": "Thu, 17 Dec 2026 03:22:18 GMT",
+    "etag": "W/\"6b23556d-32ee\"",
+    "modified": "Thu, 17 Dec 2026 03:22:21 GMT",
     "config": "14eda19d602c83fa"
   },
   "andrej-karpathy": {
@@ -72,7 +72,7 @@
   "sebastian-raschka": {
     "state": "ok",
     "items": 20,
-    "etag": "W/\"2a669c-L7pD7nhySkyRI5231qXeFDg2UfI\"",
+    "etag": "W/\"2a669c-fMRS/CFx5aWrZdmkY38aezmVAjA\"",
     "modified": null,
     "config": "8a04046b56162fd8"
   },
@@ -86,8 +86,8 @@
   "lilian-weng": {
     "state": "ok",
     "items": 52,
-    "etag": "W/\"6a55d3e3-13718\"",
-    "modified": "Tue, 14 Jul 2026 06:14:59 GMT",
+    "etag": "W/\"6a55d3e4-13718\"",
+    "modified": "Tue, 14 Jul 2026 06:15:00 GMT",
     "config": "6acf8514f6114046"
   },
   "andrew-ng": {
@@ -111,14 +111,14 @@
     "state": "ok",
     "items": 32,
     "etag": null,
-    "modified": "Fri, 18 Dec 2026 15:16:04 GMT",
+    "modified": "Sat, 19 Dec 2026 03:39:10 GMT",
     "config": "bc4cfbd2310eae30"
   },
   "seth-godin": {
     "state": "ok",
     "items": 10,
-    "etag": "W/\"6ca1681537deac4da685aee21d8759dd\"",
-    "modified": "Fri, 18 Dec 2026 10:03:00 GMT",
+    "etag": "W/\"5fd7c423d7a5d5ff6a93a6b86b0d7069\"",
+    "modified": "Sat, 19 Dec 2026 10:03:00 GMT",
     "config": "0cd7631b3ff1b339"
   },
   "morgan-housel": {
@@ -159,16 +159,17 @@
   "shane-parrish": {
     "state": "ok",
     "items": 20,
-    "etag": "W/\"260a32052ff2bed044b8ee78c80ec9f8\"",
-    "modified": "Thu, 17 Dec 2026 10:55:00 GMT",
+    "etag": "W/\"4ec8803583ce1580a1fcd6c2da0dd29e\"",
+    "modified": "Sat, 19 Dec 2026 11:45:08 GMT",
     "config": "508f35440ebada94"
   },
   "annie-duke": {
-    "state": "ok",
+    "state": "error",
     "items": 10,
     "etag": "W/\"1998b3616a8b1d3042853fd1d5efa17b\"",
     "modified": "Mon, 30 Nov 2026 14:32:33 GMT",
-    "config": "4b490be15101ec9c"
+    "config": "4b490be15101ec9c",
+    "error": "No readable RSS or Atom entries"
   },
   "richard-feynman": {
     "state": "error",
@@ -186,8 +187,8 @@
   "tyler-cowen": {
     "state": "ok",
     "items": 13,
-    "etag": "\"7783af2b918a2318c798962cf2d1417f\"",
-    "modified": "Fri, 18 Dec 2026 22:55:24 GMT",
+    "etag": "\"dcb576957453fc1993193f2f900fecfb\"",
+    "modified": "Sat, 19 Dec 2026 07:40:01 GMT",
     "config": "3bf22a9cfdc472ce"
   },
   "ben-thompson": {
@@ -200,7 +201,7 @@
   "gergely-orosz": {
     "state": "ok",
     "items": 20,
-    "etag": "W/\"b6dc7-DfaZL1SxfFRspAZvm8VPUfzRUcg\"",
+    "etag": "W/\"b6dc7-4L9nwok4PXPJzjWNFP/b5yJQ9cQ\"",
     "modified": null,
     "config": "85c054a47a28e49f"
   }
