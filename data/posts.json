@@ -701,6 +701,23 @@
     "score": 51.0
   },
   {
+    "id": "3fbbf264c926e4723d65",
+    "title": "Looped Transformers, Qwen4 on the DGX Spark, and the Open-Weight Gap",
+    "url": "https://magazine.sebastianraschka.com/p/roundup-looped-transformers-qwen4",
+    "authorId": "sebastian-raschka",
+    "author": "Sebastian Raschka",
+    "sourceId": "sebastian-raschka",
+    "source": "Personal site",
+    "type": "Article",
+    "published": "2026-12-19",
+    "excerpt": "",
+    "category": "ai",
+    "tags": [],
+    "fetchedAt": "2026-12-19T21:26:34+00:00",
+    "timelessScore": 36,
+    "score": 51.0
+  },
+  {
     "id": "6c747d017e491630690a",
     "title": "The Great Recession and fertility",
     "url": "https://marginalrevolution.com/marginalrevolution/2026/12/the-great-recession-and-fertility.html",
@@ -787,6 +804,23 @@
     "tags": [],
     "fetchedAt": "2026-11-30T12:13:31+00:00",
     "timelessScore": 40,
+    "score": 51.0
+  },
+  {
+    "id": "ebc748c049e712319ae8",
+    "title": "Debt information and legal institutions in ancient Greece",
+    "url": "https://marginalrevolution.com/marginalrevolution/2026/12/debt-information-and-legal-institutions-in-ancient-greece.html",
+    "authorId": "tyler-cowen",
+    "author": "Tyler Cowen",
+    "sourceId": "tyler-cowen",
+    "source": "Personal site",
+    "type": "Article",
+    "published": "2026-12-19",
+    "excerpt": "",
+    "category": "economics",
+    "tags": [],
+    "fetchedAt": "2026-12-19T21:26:34+00:00",
+    "timelessScore": 36,
     "score": 51.0
   },
   {
