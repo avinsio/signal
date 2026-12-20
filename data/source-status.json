@@ -58,8 +58,8 @@
   "jeremy-howard": {
     "state": "ok",
     "items": 4,
-    "etag": "W/\"6b23556a-32ee\"",
-    "modified": "Thu, 17 Dec 2026 03:22:18 GMT",
+    "etag": "W/\"6b23556d-32ee\"",
+    "modified": "Thu, 17 Dec 2026 03:22:21 GMT",
     "config": "14eda19d602c83fa"
   },
   "andrej-karpathy": {
@@ -72,7 +72,7 @@
   "sebastian-raschka": {
     "state": "ok",
     "items": 20,
-    "etag": "W/\"2a6955-p2/1gjgDB5nETkh+yX3Yfh0y3dI\"",
+    "etag": "W/\"2a6955-fVzc8foXBFPsln3D627F44wofqY\"",
     "modified": null,
     "config": "8a04046b56162fd8"
   },
@@ -111,7 +111,7 @@
     "state": "ok",
     "items": 32,
     "etag": null,
-    "modified": "Sun, 20 Dec 2026 03:44:11 GMT",
+    "modified": "Sun, 20 Dec 2026 17:03:05 GMT",
     "config": "bc4cfbd2310eae30"
   },
   "seth-godin": {
@@ -145,7 +145,7 @@
   "sam-altman": {
     "state": "ok",
     "items": 29,
-    "etag": "\"90924fd4beb74a85ebe39e8a6fb7f9eb\"",
+    "etag": "\"b5566013c7a3cd3a2467085be0bb3a50\"",
     "modified": null,
     "config": "a42c7bcc37b35c65"
   },
@@ -164,11 +164,12 @@
     "config": "508f35440ebada94"
   },
   "annie-duke": {
-    "state": "ok",
+    "state": "error",
     "items": 10,
     "etag": "W/\"1998b3616a8b1d3042853fd1d5efa17b\"",
     "modified": "Mon, 30 Nov 2026 14:32:33 GMT",
-    "config": "4b490be15101ec9c"
+    "config": "4b490be15101ec9c",
+    "error": "No readable RSS or Atom entries"
   },
   "richard-feynman": {
     "state": "error",
@@ -185,9 +186,9 @@
   },
   "tyler-cowen": {
     "state": "ok",
-    "items": 13,
-    "etag": "\"db000304ccbb63d570d16c478b816337\"",
-    "modified": "Sun, 20 Dec 2026 08:41:46 GMT",
+    "items": 14,
+    "etag": "\"202a64747dd1bbd3f9018331ce948177\"",
+    "modified": "Sun, 20 Dec 2026 19:09:13 GMT",
     "config": "3bf22a9cfdc472ce"
   },
   "ben-thompson": {
@@ -200,7 +201,7 @@
   "gergely-orosz": {
     "state": "ok",
     "items": 20,
-    "etag": "W/\"b6dc7-xavEiDD+sAj+gQDWiCjvEkCGxx8\"",
+    "etag": "W/\"b6dc7-UoCXh0lUPxXoXRdN5mFHq91eRcQ\"",
     "modified": null,
     "config": "85c054a47a28e49f"
   }
