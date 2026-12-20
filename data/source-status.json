@@ -72,7 +72,7 @@
   "sebastian-raschka": {
     "state": "ok",
     "items": 20,
-    "etag": "W/\"2a6955-KODRtRrTl4Lc7/Eg0mN/JncWXLA\"",
+    "etag": "W/\"2a6955-p2/1gjgDB5nETkh+yX3Yfh0y3dI\"",
     "modified": null,
     "config": "8a04046b56162fd8"
   },
@@ -111,14 +111,14 @@
     "state": "ok",
     "items": 32,
     "etag": null,
-    "modified": "Sat, 19 Dec 2026 17:35:16 GMT",
+    "modified": "Sun, 20 Dec 2026 03:44:11 GMT",
     "config": "bc4cfbd2310eae30"
   },
   "seth-godin": {
     "state": "ok",
     "items": 10,
-    "etag": "W/\"5fd7c423d7a5d5ff6a93a6b86b0d7069\"",
-    "modified": "Sat, 19 Dec 2026 10:03:00 GMT",
+    "etag": "W/\"ecc5c2b4d872d0c6c9820f5d89949348\"",
+    "modified": "Sun, 20 Dec 2026 10:03:00 GMT",
     "config": "0cd7631b3ff1b339"
   },
   "morgan-housel": {
@@ -145,7 +145,7 @@
   "sam-altman": {
     "state": "ok",
     "items": 29,
-    "etag": "\"4d842b8ec2cc516e2e355c594965885e\"",
+    "etag": "\"90924fd4beb74a85ebe39e8a6fb7f9eb\"",
     "modified": null,
     "config": "a42c7bcc37b35c65"
   },
@@ -186,8 +186,8 @@
   "tyler-cowen": {
     "state": "ok",
     "items": 13,
-    "etag": "\"d083e9e880862da831ba96addbd01042\"",
-    "modified": "Sat, 19 Dec 2026 19:42:27 GMT",
+    "etag": "\"db000304ccbb63d570d16c478b816337\"",
+    "modified": "Sun, 20 Dec 2026 08:41:46 GMT",
     "config": "3bf22a9cfdc472ce"
   },
   "ben-thompson": {
@@ -200,7 +200,7 @@
   "gergely-orosz": {
     "state": "ok",
     "items": 20,
-    "etag": "W/\"b6dc7-qaozRKENu4PfOjpKeELIogDyJiU\"",
+    "etag": "W/\"b6dc7-xavEiDD+sAj+gQDWiCjvEkCGxx8\"",
     "modified": null,
     "config": "85c054a47a28e49f"
   }
