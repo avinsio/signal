@@ -705,6 +705,23 @@
     "score": 51.0
   },
   {
+    "id": "7e60241a8b0de5f78b20",
+    "title": "The Pragmatic Engineer essay challenge: category winners and essays worth reading (Part 2)",
+    "url": "https://newsletter.pragmaticengineer.com/p/essay-challenge-part-2",
+    "authorId": "gergely-orosz",
+    "author": "Gergely Orosz",
+    "sourceId": "gergely-orosz",
+    "source": "Personal site",
+    "type": "Newsletter",
+    "published": "2026-12-22",
+    "excerpt": "",
+    "category": "career",
+    "tags": [],
+    "fetchedAt": "2026-12-22T23:14:07+00:00",
+    "timelessScore": 36,
+    "score": 51.0
+  },
+  {
     "id": "a339a892849fa448a88f",
     "title": "Bliki: Generated Glossary",
     "url": "https://martinfowler.com/bliki/GeneratedGlossary.html",
@@ -722,6 +739,23 @@
     "score": 51.0
   },
   {
+    "id": "cf6b9aa33f2f89480bf1",
+    "title": "A Theory of Complexity Aversion",
+    "url": "https://marginalrevolution.com/marginalrevolution/2026/12/a-theory-of-complexity-aversion.html",
+    "authorId": "tyler-cowen",
+    "author": "Tyler Cowen",
+    "sourceId": "tyler-cowen",
+    "source": "Personal site",
+    "type": "Article",
+    "published": "2026-12-22",
+    "excerpt": "",
+    "category": "economics",
+    "tags": [],
+    "fetchedAt": "2026-12-22T23:14:07+00:00",
+    "timelessScore": 36,
+    "score": 51.0
+  },
+  {
     "id": "d778f45ea820e0c8f4bd",
     "title": "When it breaks…",
     "url": "https://seths.blog/2026/12/when-it-breaks/",
@@ -735,6 +769,23 @@
     "category": "business",
     "tags": [],
     "fetchedAt": "2026-12-22T14:14:27+00:00",
+    "timelessScore": 36,
+    "score": 51.0
+  },
+  {
+    "id": "f3b5337d4755bfa42927",
+    "title": "Winter Break: December 22nd to January 4th",
+    "url": "https://stratechery.com/2026/winter-break-december-22nd-to-january-4th/",
+    "authorId": "ben-thompson",
+    "author": "Ben Thompson",
+    "sourceId": "ben-thompson",
+    "source": "Personal site",
+    "type": "Article",
+    "published": "2026-12-22",
+    "excerpt": "",
+    "category": "economics",
+    "tags": [],
+    "fetchedAt": "2026-12-22T23:14:07+00:00",
     "timelessScore": 36,
     "score": 51.0
   },
