@@ -72,7 +72,7 @@
   "sebastian-raschka": {
     "state": "ok",
     "items": 20,
-    "etag": "W/\"2a69b2-rtWiu6zpcmqKUH9I10wTCQov12A\"",
+    "etag": "W/\"282182-gmzBr33Fskl7YDKnzRI11kdXbg4\"",
     "modified": null,
     "config": "8a04046b56162fd8"
   },
@@ -86,8 +86,8 @@
   "lilian-weng": {
     "state": "ok",
     "items": 52,
-    "etag": "W/\"6a55d3e3-13718\"",
-    "modified": "Tue, 14 Jul 2026 06:14:59 GMT",
+    "etag": "W/\"6a55d3e4-13718\"",
+    "modified": "Tue, 14 Jul 2026 06:15:00 GMT",
     "config": "6acf8514f6114046"
   },
   "andrew-ng": {
@@ -111,21 +111,21 @@
     "state": "ok",
     "items": 32,
     "etag": null,
-    "modified": "Mon, 21 Dec 2026 17:07:09 GMT",
+    "modified": "Tue, 22 Dec 2026 11:17:26 GMT",
     "config": "bc4cfbd2310eae30"
   },
   "seth-godin": {
     "state": "ok",
     "items": 10,
-    "etag": "W/\"bea5b2abc92b682dec948c102d152f0e\"",
-    "modified": "Mon, 21 Dec 2026 10:03:00 GMT",
+    "etag": "W/\"bac7b6e205928552ffeeb64bddd53979\"",
+    "modified": "Tue, 22 Dec 2026 10:03:00 GMT",
     "config": "0cd7631b3ff1b339"
   },
   "morgan-housel": {
     "state": "ok",
     "items": 60,
-    "etag": "W/\"6b22daf4-3b84e\"",
-    "modified": "Wed, 16 Dec 2026 18:39:48 GMT",
+    "etag": "W/\"6b22daf2-3b84e\"",
+    "modified": "Wed, 16 Dec 2026 18:39:46 GMT",
     "config": "fd87f8ec3f874d7c"
   },
   "paul-graham": {
@@ -145,7 +145,7 @@
   "sam-altman": {
     "state": "ok",
     "items": 29,
-    "etag": "\"3a51392158f8507e1883133c9ed7a923\"",
+    "etag": "\"a098d963eef2dc661b06e16efa6f2b22\"",
     "modified": null,
     "config": "a42c7bcc37b35c65"
   },
@@ -159,8 +159,8 @@
   "shane-parrish": {
     "state": "ok",
     "items": 20,
-    "etag": "W/\"a62f6d018be921b3dd64a72717afd00b\"",
-    "modified": "Mon, 21 Dec 2026 23:49:18 GMT",
+    "etag": "W/\"7d1090a7dc9a7833ea7ab9149e19514f\"",
+    "modified": "Tue, 22 Dec 2026 13:18:03 GMT",
     "config": "508f35440ebada94"
   },
   "annie-duke": {
@@ -186,8 +186,8 @@
   "tyler-cowen": {
     "state": "ok",
     "items": 15,
-    "etag": "\"63a941c43486b301805b4572ed7f03be\"",
-    "modified": "Mon, 21 Dec 2026 19:50:48 GMT",
+    "etag": "\"734a2cb31f17a00fa389b713de6b39d6\"",
+    "modified": "Tue, 22 Dec 2026 10:52:02 GMT",
     "config": "3bf22a9cfdc472ce"
   },
   "ben-thompson": {
@@ -200,7 +200,7 @@
   "gergely-orosz": {
     "state": "ok",
     "items": 20,
-    "etag": "W/\"b6dc7-d5LOJYGNTK6bISnr1kDsyUT1WfI\"",
+    "etag": "W/\"b6dc7-ZXrzFHg666wjyIgdleBiEzzZLl8\"",
     "modified": null,
     "config": "85c054a47a28e49f"
   }
