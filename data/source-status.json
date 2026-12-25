@@ -72,7 +72,7 @@
   "sebastian-raschka": {
     "state": "ok",
     "items": 20,
-    "etag": "W/\"282326-xxuczlxPyoSZicWcI4KoZvaJGPg\"",
+    "etag": "W/\"282326-0/DOCEBbOHnqKoEQSWWaxrfXFHg\"",
     "modified": null,
     "config": "8a04046b56162fd8"
   },
@@ -86,8 +86,8 @@
   "lilian-weng": {
     "state": "ok",
     "items": 52,
-    "etag": "W/\"6a55d3e4-13718\"",
-    "modified": "Tue, 14 Jul 2026 06:15:00 GMT",
+    "etag": "W/\"6a55d3e3-13718\"",
+    "modified": "Tue, 14 Jul 2026 06:14:59 GMT",
     "config": "6acf8514f6114046"
   },
   "andrew-ng": {
@@ -111,21 +111,21 @@
     "state": "ok",
     "items": 32,
     "etag": null,
-    "modified": "Fri, 25 Dec 2026 13:58:15 GMT",
+    "modified": "Fri, 25 Dec 2026 18:07:37 GMT",
     "config": "bc4cfbd2310eae30"
   },
   "seth-godin": {
     "state": "ok",
     "items": 10,
-    "etag": "W/\"8af791eb6557b7bc82b552adffaf923c\"",
-    "modified": "Fri, 25 Dec 2026 10:03:00 GMT",
+    "etag": "W/\"94cffc2a0ec0af2245896c155e93b114\"",
+    "modified": "Fri, 25 Dec 2026 15:19:46 GMT",
     "config": "0cd7631b3ff1b339"
   },
   "morgan-housel": {
     "state": "ok",
     "items": 60,
-    "etag": "W/\"6b22daf2-3b84e\"",
-    "modified": "Wed, 16 Dec 2026 18:39:46 GMT",
+    "etag": "W/\"6b22daf4-3b84e\"",
+    "modified": "Wed, 16 Dec 2026 18:39:48 GMT",
     "config": "fd87f8ec3f874d7c"
   },
   "paul-graham": {
@@ -145,7 +145,7 @@
   "sam-altman": {
     "state": "ok",
     "items": 29,
-    "etag": "\"9810a7046c3199376c9b507c5835aa2e\"",
+    "etag": "\"d9c5f49a58f646c73b4de84f46aa5088\"",
     "modified": null,
     "config": "a42c7bcc37b35c65"
   },
@@ -186,8 +186,8 @@
   "tyler-cowen": {
     "state": "ok",
     "items": 13,
-    "etag": "\"54497a395fc96973a1744ada7cb0b07e\"",
-    "modified": "Fri, 25 Dec 2026 12:16:44 GMT",
+    "etag": "\"755686626f48b481812176ddb90ebffc\"",
+    "modified": "Fri, 25 Dec 2026 18:44:57 GMT",
     "config": "3bf22a9cfdc472ce"
   },
   "ben-thompson": {
@@ -200,7 +200,7 @@
   "gergely-orosz": {
     "state": "ok",
     "items": 20,
-    "etag": "W/\"ad1f7-uEYMGLjhiu/L3ACiG9uqfznmeqQ\"",
+    "etag": "W/\"ad1f7-psGVOXfQC65O8qi5t36xmA2RS+E\"",
     "modified": null,
     "config": "85c054a47a28e49f"
   }
