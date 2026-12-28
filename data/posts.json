@@ -156,6 +156,23 @@
     "score": 55.8
   },
   {
+    "id": "72d76b704bd4c298485b",
+    "title": "Thinking is Wondrously Human",
+    "url": "https://calnewport.com/thinking-is-wondrously-human/",
+    "authorId": "cal-newport",
+    "author": "Cal Newport",
+    "sourceId": "cal-newport",
+    "source": "Personal site",
+    "type": "Article",
+    "published": "2026-12-28",
+    "excerpt": "",
+    "category": "learning",
+    "tags": [],
+    "fetchedAt": "2026-12-28T22:36:26+00:00",
+    "timelessScore": 40,
+    "score": 55.0
+  },
+  {
     "id": "cd7e939efe951b0f4e94",
     "title": "2026 Year in Review",
     "url": "https://eugeneyan.com/writing/2026-review",
@@ -671,6 +688,23 @@
     "score": 51.0
   },
   {
+    "id": "6711135d25cd5822c61d",
+    "title": "Would you rather…",
+    "url": "https://seths.blog/2026/12/would-you-rather/",
+    "authorId": "seth-godin",
+    "author": "Seth Godin",
+    "sourceId": "seth-godin",
+    "source": "Personal site",
+    "type": "Article",
+    "published": "2026-12-28",
+    "excerpt": "",
+    "category": "business",
+    "tags": [],
+    "fetchedAt": "2026-12-28T22:36:26+00:00",
+    "timelessScore": 36,
+    "score": 51.0
+  },
+  {
     "id": "6e5c59b039557718cd70",
     "title": "Chinese guy tries to summarize why Elon might think we live in a simulation",
     "url": "https://marginalrevolution.com/marginalrevolution/2026/12/chinese-guy-tries-to-summarize-why-elon-might-think-we-live-in-a-simulation.html",
@@ -684,6 +718,23 @@
     "category": "economics",
     "tags": [],
     "fetchedAt": "2026-12-28T06:50:26+00:00",
+    "timelessScore": 36,
+    "score": 51.0
+  },
+  {
+    "id": "aadfafd8b589b7b4f598",
+    "title": "Teortaxes rant on AI",
+    "url": "https://marginalrevolution.com/marginalrevolution/2026/12/teortaxes-rant-on-ai.html",
+    "authorId": "tyler-cowen",
+    "author": "Tyler Cowen",
+    "sourceId": "tyler-cowen",
+    "source": "Personal site",
+    "type": "Article",
+    "published": "2026-12-28",
+    "excerpt": "",
+    "category": "economics",
+    "tags": [],
+    "fetchedAt": "2026-12-28T22:36:26+00:00",
     "timelessScore": 36,
     "score": 51.0
   },

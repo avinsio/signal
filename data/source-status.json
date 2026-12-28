@@ -23,8 +23,8 @@
   "dan-luu": {
     "state": "ok",
     "items": 80,
-    "etag": "W/\"6b111a59-659f7d\"",
-    "modified": "Thu, 03 Dec 2026 07:29:29 GMT",
+    "etag": "W/\"6b263848-659f7d\"",
+    "modified": "Sat, 19 Dec 2026 07:54:48 GMT",
     "config": "0983b4b6f90256d7"
   },
   "jessie-frazelle": {
@@ -72,7 +72,7 @@
   "sebastian-raschka": {
     "state": "ok",
     "items": 20,
-    "etag": "W/\"282326-aTTikwJJbJNjE4kX9O3iPp35TdQ\"",
+    "etag": "W/\"282326-YSOwglHUpGKYA+gJvq7MuGPHbFM\"",
     "modified": null,
     "config": "8a04046b56162fd8"
   },
@@ -96,29 +96,29 @@
   "derek-sivers": {
     "state": "ok",
     "items": 50,
-    "etag": "\"6b2c780c-2df24\"",
-    "modified": "Thu, 24 Dec 2026 01:40:28 GMT",
+    "etag": "\"6b329acf-2df24\"",
+    "modified": "Mon, 28 Dec 2026 17:22:23 GMT",
     "config": "7589c5d68ab4fe37"
   },
   "cal-newport": {
     "state": "ok",
     "items": 8,
-    "etag": "W/\"05c3e35330cbe240ca982205dcb5c8b2\"",
-    "modified": "Mon, 14 Dec 2026 11:00:00 GMT",
+    "etag": "W/\"81efe6cb07528c8b4885bbb9ee4b27aa\"",
+    "modified": "Mon, 28 Dec 2026 11:00:00 GMT",
     "config": "49028212fdf8d976"
   },
   "james-clear": {
     "state": "ok",
     "items": 32,
     "etag": null,
-    "modified": "Sun, 27 Dec 2026 19:53:28 GMT",
+    "modified": "Mon, 28 Dec 2026 05:01:24 GMT",
     "config": "bc4cfbd2310eae30"
   },
   "seth-godin": {
     "state": "ok",
     "items": 10,
-    "etag": "W/\"2f55bf6cf916b9975fbbcb8a0bb54f51\"",
-    "modified": "Sun, 27 Dec 2026 10:03:00 GMT",
+    "etag": "W/\"dcd3a645abbcb6d7445ea4e68e3cad98\"",
+    "modified": "Mon, 28 Dec 2026 10:03:00 GMT",
     "config": "0cd7631b3ff1b339"
   },
   "morgan-housel": {
@@ -145,7 +145,7 @@
   "sam-altman": {
     "state": "ok",
     "items": 29,
-    "etag": "\"77ba43ad829e474cc28af15693baa66e\"",
+    "etag": "\"0d91b94b6bba717d8a698e4802112ef5\"",
     "modified": null,
     "config": "a42c7bcc37b35c65"
   },
@@ -164,11 +164,12 @@
     "config": "508f35440ebada94"
   },
   "annie-duke": {
-    "state": "ok",
+    "state": "error",
     "items": 10,
     "etag": "W/\"1998b3616a8b1d3042853fd1d5efa17b\"",
     "modified": "Mon, 30 Nov 2026 14:32:33 GMT",
-    "config": "4b490be15101ec9c"
+    "config": "4b490be15101ec9c",
+    "error": "No readable RSS or Atom entries"
   },
   "richard-feynman": {
     "state": "error",
@@ -186,8 +187,8 @@
   "tyler-cowen": {
     "state": "ok",
     "items": 12,
-    "etag": "\"d0b89738361876617652596e3366163e\"",
-    "modified": "Mon, 28 Dec 2026 06:17:56 GMT",
+    "etag": "\"20999890768cec9ce2dfe305a0ca211c\"",
+    "modified": "Mon, 28 Dec 2026 17:56:49 GMT",
     "config": "3bf22a9cfdc472ce"
   },
   "ben-thompson": {
@@ -200,7 +201,7 @@
   "gergely-orosz": {
     "state": "ok",
     "items": 20,
-    "etag": "W/\"ad1f7-nUta6KrX2p9u/LEW0Xe+QgW9uMs\"",
+    "etag": "W/\"ad1f8-j+SADEmJxuCa+m0547A9ybWVwng\"",
     "modified": null,
     "config": "85c054a47a28e49f"
   }
