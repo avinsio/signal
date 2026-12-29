@@ -23,8 +23,8 @@
   "dan-luu": {
     "state": "ok",
     "items": 80,
-    "etag": "W/\"6b263848-659f7d\"",
-    "modified": "Sat, 19 Dec 2026 07:54:48 GMT",
+    "etag": "W/\"6b3354a1-659f7d\"",
+    "modified": "Tue, 29 Dec 2026 06:35:13 GMT",
     "config": "0983b4b6f90256d7"
   },
   "jessie-frazelle": {
@@ -72,7 +72,7 @@
   "sebastian-raschka": {
     "state": "ok",
     "items": 20,
-    "etag": "W/\"282326-YSOwglHUpGKYA+gJvq7MuGPHbFM\"",
+    "etag": "W/\"282326-a0IEKpyJ5blV8+F0gTpUX+BRD+U\"",
     "modified": null,
     "config": "8a04046b56162fd8"
   },
@@ -111,7 +111,7 @@
     "state": "ok",
     "items": 32,
     "etag": null,
-    "modified": "Mon, 28 Dec 2026 05:01:24 GMT",
+    "modified": "Mon, 28 Dec 2026 20:00:10 GMT",
     "config": "bc4cfbd2310eae30"
   },
   "seth-godin": {
@@ -124,8 +124,8 @@
   "morgan-housel": {
     "state": "ok",
     "items": 60,
-    "etag": "W/\"6b22daf2-3b84e\"",
-    "modified": "Wed, 16 Dec 2026 18:39:46 GMT",
+    "etag": "W/\"6b22daf4-3b84e\"",
+    "modified": "Wed, 16 Dec 2026 18:39:48 GMT",
     "config": "fd87f8ec3f874d7c"
   },
   "paul-graham": {
@@ -145,7 +145,7 @@
   "sam-altman": {
     "state": "ok",
     "items": 29,
-    "etag": "\"0d91b94b6bba717d8a698e4802112ef5\"",
+    "etag": "\"da5d27399d82192f5735c065779bdfaa\"",
     "modified": null,
     "config": "a42c7bcc37b35c65"
   },
@@ -164,12 +164,11 @@
     "config": "508f35440ebada94"
   },
   "annie-duke": {
-    "state": "error",
+    "state": "ok",
     "items": 10,
     "etag": "W/\"1998b3616a8b1d3042853fd1d5efa17b\"",
     "modified": "Mon, 30 Nov 2026 14:32:33 GMT",
-    "config": "4b490be15101ec9c",
-    "error": "No readable RSS or Atom entries"
+    "config": "4b490be15101ec9c"
   },
   "richard-feynman": {
     "state": "error",
@@ -187,8 +186,8 @@
   "tyler-cowen": {
     "state": "ok",
     "items": 12,
-    "etag": "\"20999890768cec9ce2dfe305a0ca211c\"",
-    "modified": "Mon, 28 Dec 2026 17:56:49 GMT",
+    "etag": "\"bdc09de49f0d335db3a97da4482f2b17\"",
+    "modified": "Tue, 29 Dec 2026 05:32:39 GMT",
     "config": "3bf22a9cfdc472ce"
   },
   "ben-thompson": {
@@ -201,7 +200,7 @@
   "gergely-orosz": {
     "state": "ok",
     "items": 20,
-    "etag": "W/\"ad1f8-j+SADEmJxuCa+m0547A9ybWVwng\"",
+    "etag": "W/\"ad1f8-DTx43/ORcvucHT89cnHUOi9yQxA\"",
     "modified": null,
     "config": "85c054a47a28e49f"
   }
