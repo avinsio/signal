@@ -23,8 +23,8 @@
   "dan-luu": {
     "state": "ok",
     "items": 80,
-    "etag": "W/\"6b3354a1-659f7d\"",
-    "modified": "Tue, 29 Dec 2026 06:35:13 GMT",
+    "etag": "W/\"6b111a59-659f7d\"",
+    "modified": "Thu, 03 Dec 2026 07:29:29 GMT",
     "config": "0983b4b6f90256d7"
   },
   "jessie-frazelle": {
@@ -72,7 +72,7 @@
   "sebastian-raschka": {
     "state": "ok",
     "items": 20,
-    "etag": "W/\"282326-a0IEKpyJ5blV8+F0gTpUX+BRD+U\"",
+    "etag": "W/\"282326-RAvF0vRQCe/cjDKBS5dtXa0hPWY\"",
     "modified": null,
     "config": "8a04046b56162fd8"
   },
@@ -111,21 +111,21 @@
     "state": "ok",
     "items": 32,
     "etag": null,
-    "modified": "Mon, 28 Dec 2026 20:00:10 GMT",
+    "modified": "Tue, 29 Dec 2026 19:59:02 GMT",
     "config": "bc4cfbd2310eae30"
   },
   "seth-godin": {
     "state": "ok",
     "items": 10,
-    "etag": "W/\"dcd3a645abbcb6d7445ea4e68e3cad98\"",
-    "modified": "Mon, 28 Dec 2026 10:03:00 GMT",
+    "etag": "W/\"d417f6a5c523aa0d7e4de98df96420c0\"",
+    "modified": "Tue, 29 Dec 2026 16:27:27 GMT",
     "config": "0cd7631b3ff1b339"
   },
   "morgan-housel": {
     "state": "ok",
     "items": 60,
-    "etag": "W/\"6b22daf4-3b84e\"",
-    "modified": "Wed, 16 Dec 2026 18:39:48 GMT",
+    "etag": "W/\"6b22daf2-3b84e\"",
+    "modified": "Wed, 16 Dec 2026 18:39:46 GMT",
     "config": "fd87f8ec3f874d7c"
   },
   "paul-graham": {
@@ -145,7 +145,7 @@
   "sam-altman": {
     "state": "ok",
     "items": 29,
-    "etag": "\"da5d27399d82192f5735c065779bdfaa\"",
+    "etag": "\"d2a78237804ea297d32900403b53debf\"",
     "modified": null,
     "config": "a42c7bcc37b35c65"
   },
@@ -186,8 +186,8 @@
   "tyler-cowen": {
     "state": "ok",
     "items": 12,
-    "etag": "\"bdc09de49f0d335db3a97da4482f2b17\"",
-    "modified": "Tue, 29 Dec 2026 05:32:39 GMT",
+    "etag": "\"d5cfeff976b366fcc542ad50f4a52026\"",
+    "modified": "Tue, 29 Dec 2026 19:28:20 GMT",
     "config": "3bf22a9cfdc472ce"
   },
   "ben-thompson": {
@@ -200,7 +200,7 @@
   "gergely-orosz": {
     "state": "ok",
     "items": 20,
-    "etag": "W/\"ad1f8-DTx43/ORcvucHT89cnHUOi9yQxA\"",
+    "etag": "W/\"b0bc4-6RhwcEFpOHJz+xKWnOmK1KU3DAc\"",
     "modified": null,
     "config": "85c054a47a28e49f"
   }
