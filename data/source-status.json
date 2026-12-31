@@ -72,7 +72,7 @@
   "sebastian-raschka": {
     "state": "ok",
     "items": 20,
-    "etag": "W/\"282326-DwjX0GgJ2cQ93HZfQbilPKv1QQM\"",
+    "etag": "W/\"2aad42-tHEwKgnmJRhoDmLVjDzFolW5zcA\"",
     "modified": null,
     "config": "8a04046b56162fd8"
   },
@@ -111,21 +111,21 @@
     "state": "ok",
     "items": 32,
     "etag": null,
-    "modified": "Wed, 30 Dec 2026 20:15:18 GMT",
+    "modified": "Thu, 31 Dec 2026 11:02:24 GMT",
     "config": "bc4cfbd2310eae30"
   },
   "seth-godin": {
     "state": "ok",
     "items": 10,
-    "etag": "W/\"38ca7ed03d4873de3eb8fdda3b20b0b6\"",
-    "modified": "Wed, 30 Dec 2026 10:03:00 GMT",
+    "etag": "W/\"2a9a83027733197130deb6e442c1c0a3\"",
+    "modified": "Thu, 31 Dec 2026 10:03:00 GMT",
     "config": "0cd7631b3ff1b339"
   },
   "morgan-housel": {
     "state": "ok",
     "items": 60,
-    "etag": "W/\"6b35e9e7-3b84e\"",
-    "modified": "Thu, 31 Dec 2026 05:36:39 GMT",
+    "etag": "W/\"6b35e9e8-3b84e\"",
+    "modified": "Thu, 31 Dec 2026 05:36:40 GMT",
     "config": "fd87f8ec3f874d7c"
   },
   "paul-graham": {
@@ -145,7 +145,7 @@
   "sam-altman": {
     "state": "ok",
     "items": 29,
-    "etag": "\"37b70a3efa646d8b1ca9c9aa93184871\"",
+    "etag": "\"516bbea1cd2555ba0f49da44d6b91fa8\"",
     "modified": null,
     "config": "a42c7bcc37b35c65"
   },
@@ -159,8 +159,8 @@
   "shane-parrish": {
     "state": "ok",
     "items": 20,
-    "etag": "W/\"ce2ebcfac0f64124da0079567d4a9128\"",
-    "modified": "Wed, 30 Dec 2026 19:16:56 GMT",
+    "etag": "W/\"d0195a75dacf99be962f0bbedb7de63a\"",
+    "modified": "Thu, 31 Dec 2026 11:15:42 GMT",
     "config": "508f35440ebada94"
   },
   "annie-duke": {
@@ -185,9 +185,9 @@
   },
   "tyler-cowen": {
     "state": "ok",
-    "items": 13,
-    "etag": "\"5f7d1b55d66bba240a743c922483c359\"",
-    "modified": "Thu, 31 Dec 2026 06:13:46 GMT",
+    "items": 14,
+    "etag": "\"7ca3532ea7dd7493efa0828c5831177d\"",
+    "modified": "Thu, 31 Dec 2026 16:51:21 GMT",
     "config": "3bf22a9cfdc472ce"
   },
   "ben-thompson": {
@@ -200,7 +200,7 @@
   "gergely-orosz": {
     "state": "ok",
     "items": 20,
-    "etag": "W/\"bc650-fHdvSqJPUaLDtkR1M25MEEXYTMM\"",
+    "etag": "W/\"bc650-NZoVZSSUK4qNoeLrct1vsKdSH8M\"",
     "modified": null,
     "config": "85c054a47a28e49f"
   }
